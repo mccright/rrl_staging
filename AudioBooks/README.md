@@ -6858,6 +6858,23 @@ Wikipedia Summary: [wikipedia.org/wiki/The_Assassination_Bureau,_Ltd](https://en
 </details>
 
 
+<details>
+<summary><a name="darwin_elevator_by_jason_m_hough"></a>The Darwin Elevator -- The Dire Earth Cycle, #1 in series. By Jason M. Hough. 2013 </summary>
+
+### The Darwin Elevator -- The Dire Earth Cycle, #1.  (14:00)  
+Audio: https://www.overdrive.com/media/1139045/the-darwin-elevator  
+eBook: https://www.overdrive.com/media/1223716/the-darwin-elevator  
+By [Jason M. Hough](https://www.jasonhough.com/#About)  ( – )  
+
+Reading Notes:   
+
+Wikipedia Summary: [wikipedia.org/wiki/The_Dire_Earth_Cycle](https://en.wikipedia.org/wiki/The_Dire_Earth_Cycle#The_Darwin_Elevator)  
+[Overdrive Summary](https://www.overdrive.com/media/1139045/the-darwin-elevator):  
+>In the mid-23rd century, Darwin, Australia, stands as the last human city on Earth. The world has succumbed to an alien plague, with most of the population transformed into mindless, savage creatures. The planet’s refugees flock to Darwin, where a space elevator—created by the architects of this apocalypse, the Builders—emits a plague-suppressing aura. Skyler Luiken has a rare immunity to the plague. Backed by an international crew of fellow “immunes,” he leads missions into the dangerous wasteland beyond the aura’s edge to find the resources Darwin needs to stave off collapse. But when the Elevator starts to malfunction, Skyler is tapped—along with the brilliant scientist, Dr. Tania Sharma—to solve the mystery of the failing alien technology and save the ragged remnants of humanity.  
+
+</details>
+
+
 
 
 
