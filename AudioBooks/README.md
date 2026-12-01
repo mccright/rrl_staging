@@ -6840,6 +6840,29 @@ On the calculation of volume.
 Brian & James  
 
 
+
+<details>
+<summary><a name="the_women_by_kristin_hannah"></a>The Women -- A Novel. By Kristin Hannah. 2024  </summary>
+
+### The Women -- A Novel. ()  
+Audio: https://www.overdrive.com/media/9852641/the-women  
+eBook: https://www.overdrive.com/media/9768977/the-women  
+By [Kristin Hannah](https://en.wikipedia.org/wiki/Kristin_Hannah) and on [her site](https://kristinhannah.com/about-kristin-bio/) (1960 – )  
+
+
+Reading Notes: This is a [historical fiction](https://en.wikipedia.org/wiki/Historical_fiction) novel centered around Frances "Frankie" McGrath, a young nurse from a well-off Southern California family who enlists in the [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) and serves during the [Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War). *Frankie* arrives in Vietnam a naive, inexperienced nursing school graduate, and is trained (often literally *under fire*) into a skilled trauma and surgical nurse by two seasoned nurses Ethel and Barb and by doctors who recognize her desire to learn and to serve.  There is a lot of chaos and gore along the way through her initial enlistment and volunteering for another year.  She also has two ill-fated romances before returning back to her home in Southern California -- where nobody wants to hear about her experience in Vietnam. She has the support of Ethel and Barb as she deals with post-traumatic stress disorder, addiction and depression.  
+
+Wikipedia Summary: [wikipedia.org/wiki/The_Women_(Hannah_novel)](https://en.wikipedia.org/wiki/The_Women_(Hannah_novel))  
+
+Review by [Beatriz Williams](): [nytimes.com/2024/02/01/.../the-women-kristin-hannah.html](https://www.nytimes.com/2024/02/01/books/review/the-women-kristin-hannah.html)  
+Kirkus Reviews: [kirkusreviews.com/.../the-women-hannah/](https://www.kirkusreviews.com/book-reviews/kristin-hannah/the-women-hannah/)  
+Review by Alice Cary: [bookpage.com/.../the-women-kristin-hannah-book-review/](https://www.bookpage.com/reviews/the-women-kristin-hannah-book-review/)  
+
+
+</details>
+
+
+
 <details>
 <summary><a name="assassination_bureau_by_jack_london"></a>The Assassination Bureau, Ltd. by Jack London and Robert L. Fish.  1963  </summary>
 
@@ -6854,6 +6877,23 @@ Wikipedia Summary: [wikipedia.org/wiki/The_Assassination_Bureau,_Ltd](https://en
 
 [Project Gutenberg Summary](https://www.gutenberg.org/ebooks/75562):  
 >"The Assassination Bureau, Ltd." by Jack London and Robert L. Fish is a thriller novel begun in 1910 and completed in 1963. The story follows Ivan Dragomiloff, founder of a secret assassination agency that eliminates evildoers—but only those truly deserving of death. In an unexpected twist, Dragomiloff finds himself pitted against his own organization. London abandoned the manuscript after writing 20,000 words, unable to find a satisfying conclusion. Nearly fifty years after his death, Fish completed the novel using London's notes and an outline from his widow.  
+
+</details>
+
+
+<details>
+<summary><a name="darwin_elevator_by_jason_m_hough"></a>The Darwin Elevator -- The Dire Earth Cycle, #1 in series. By Jason M. Hough. 2013 </summary>
+
+### The Darwin Elevator -- The Dire Earth Cycle, #1.  (14:00)  
+Audio: https://www.overdrive.com/media/1139045/the-darwin-elevator  
+eBook: https://www.overdrive.com/media/1223716/the-darwin-elevator  
+By [Jason M. Hough](https://www.jasonhough.com/#About)  ( – )  
+
+Reading Notes:   
+
+Wikipedia Summary: [wikipedia.org/wiki/The_Dire_Earth_Cycle](https://en.wikipedia.org/wiki/The_Dire_Earth_Cycle#The_Darwin_Elevator)  
+[Overdrive Summary](https://www.overdrive.com/media/1139045/the-darwin-elevator):  
+>In the mid-23rd century, Darwin, Australia, stands as the last human city on Earth. The world has succumbed to an alien plague, with most of the population transformed into mindless, savage creatures. The planet’s refugees flock to Darwin, where a space elevator—created by the architects of this apocalypse, the Builders—emits a plague-suppressing aura. Skyler Luiken has a rare immunity to the plague. Backed by an international crew of fellow “immunes,” he leads missions into the dangerous wasteland beyond the aura’s edge to find the resources Darwin needs to stave off collapse. But when the Elevator starts to malfunction, Skyler is tapped—along with the brilliant scientist, Dr. Tania Sharma—to solve the mystery of the failing alien technology and save the ragged remnants of humanity.  
 
 </details>
 
