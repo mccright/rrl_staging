@@ -6855,7 +6855,7 @@ Reading Notes:
 
 On the calculation of volume.  
 Brian & James  
-
+The_Immortals_Chapter_One_
 
 
 <details>
@@ -6867,7 +6867,7 @@ eBook: https://www.overdrive.com/media/9768977/the-women
 By [Kristin Hannah](https://en.wikipedia.org/wiki/Kristin_Hannah) and on [her site](https://kristinhannah.com/about-kristin-bio/) (1960 – )  
 
 
-Reading Notes: This is a [historical fiction](https://en.wikipedia.org/wiki/Historical_fiction) novel centered around Frances "Frankie" McGrath, a young nurse from a well-off Southern California family who enlists in the [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) and serves during the [Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War). *Frankie* arrives in Vietnam a naive, inexperienced nursing school graduate, and is trained (often literally *under fire*) into a skilled trauma and surgical nurse by two seasoned nurses Ethel and Barb and by doctors who recognize her desire to learn and to serve.  There is a lot of chaos and gore along the way through her initial enlistment and volunteering for another year.  She also has two ill-fated romances before returning back to her home in Southern California -- where nobody wants to hear about her experience in Vietnam. She has the support of Ethel and Barb as she deals with post-traumatic stress disorder, addiction and depression.  
+Reading Notes: This is a [historical fiction](https://en.wikipedia.org/wiki/Historical_fiction) novel centered around Frances "Frankie" McGrath, a young nurse from a well-off Southern California family who enlists in the [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) and serves during the [Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War). *Frankie* arrives in Vietnam a naive, inexperienced nursing school graduate, and is trained (often literally *under fire*) into a skilled trauma and surgical nurse by two seasoned nurses Ethel and Barb and by doctors who recognize her desire to learn and to serve.  There is a lot of chaos and gore along the way through her initial enlistment and volunteering for another year.  She also has two ill-fated romances before returning back to her home in Southern California -- where nobody wants to hear about her experience in Vietnam. She has the support of Ethel and Barb, and later hew parents, as she deals with post-traumatic stress disorder, addiction and depression.  The liar Rey and the doctor Henry add extreme complications.  
 
 Wikipedia Summary: [wikipedia.org/wiki/The_Women_(Hannah_novel)](https://en.wikipedia.org/wiki/The_Women_(Hannah_novel))  
 
@@ -6877,6 +6877,43 @@ Review by Alice Cary: [bookpage.com/.../the-women-kristin-hannah-book-review/](h
 
 
 </details>
+
+
+<details>
+<summary><a name=""></a>The Immortals. By David Duncan.  </summary>
+
+### The Immortals. (1:10)  
+(*as published in Galaxy Magazine October 1960*)  
+Audio: https://librivox.org/more-scientists-do-science-in-space-ed-reads-sci-fi-vol-xi-by-various/  
+eBook: [ia801605.us.archive.org/...file=Immortals%2C The - David Duncan%2C 2016 (25p).pdf](https://ia801605.us.archive.org/view_archive.php?archive=/33/items/GutenbergENzip/16.zip&file=Immortals%2C%20The%20-%20David%20Duncan%2C%202016%20%2825p%29.pdf)  
+online Access: https://archive.org/details/Galaxy_v19n01_1960-10/page/193/mode/1up  
+By [David Duncan](https://en.wikipedia.org/wiki/David_Duncan_(writer))  (1913 – 1999)  
+
+Reading Notes:   
+
+
+</details>
+
+
+
+<details>
+<summary><a name="last_and_first_men_by_olaf_stapledon"></a>Last and first men -- SF Masterworks,11.  By Olaf Stapledon. </summary>
+
+### Last and First Men.  (15:21)  
+Audio: https://librivox.org/last-and-first-men-by-olaf-stapledon/  
+eBook: https://www.overdrive.com/media/1850679/last-and-first-men  
+eBook and text: https://www.gutenberg.org/ebooks/79003  
+By [Olaf Stapledon, AKA William Olaf Stapledon](https://en.wikipedia.org/wiki/Olaf_Stapledon)  (1886 – 1950)  
+
+Reading Notes: *Thank you Noah Diegel for recommending this book*.  From Librovox: "A future history of humanity for two billion years until the Sun becomes too hot. Told by one of the Last Men through the mind of one of the First Men, who thinks he is writing fiction. - Summary by Mokurai" 
+
+Wikipedia Summary: https://en.wikipedia.org/wiki/Last_and_First_Men  
+[OverDrive Summary](https://www.overdrive.com/media/1850679/last-and-first-men):  
+>This text is not so much a novel as a history of the future Over the course of 2,000 million years it describes the evolutionary rise and fall of eighteen distinct races of men, of which Homo sapiens is the first and most primitive.  
+
+
+</details>
+
 
 
 
