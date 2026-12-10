@@ -6788,6 +6788,26 @@ Reading Notes: Laura "Lo" Blacklock, who works for a travel journal is assigned 
 </details>
 
 
+<details><summary><a name="the_women_by_kristin_hannah"></a>The Women -- A Novel. By Kristin Hannah. 2024  </summary>
+
+### The Women -- A Novel. (15:00)  
+Audio: https://www.overdrive.com/media/9852641/the-women  
+eBook: https://www.overdrive.com/media/9768977/the-women  
+By [Kristin Hannah](https://en.wikipedia.org/wiki/Kristin_Hannah) and on [her site](https://kristinhannah.com/about-kristin-bio/) (1960 – )  
+
+
+Reading Notes: This is a [historical fiction](https://en.wikipedia.org/wiki/Historical_fiction) novel centered around Frances "Frankie" McGrath, a young nurse from a well-off Southern California family who enlists in the [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) and serves during the [Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War). *Frankie* arrives in Vietnam a naive, inexperienced nursing school graduate, and is trained (often literally *under fire*) into a skilled trauma and surgical nurse by two seasoned nurses Ethel and Barb and by doctors who recognize her desire to learn and to serve.  There is a lot of chaos and gore along the way through her initial enlistment and volunteering for another year.  She also has two ill-fated romances before returning back to her home in Southern California -- where nobody wants to hear about her experience in Vietnam. She has the support of Ethel and Barb, and later hew parents, as she deals with post-traumatic stress disorder, addiction and depression.  The liar Rey and the doctor Henry add extreme complications.  
+
+Wikipedia Summary: [wikipedia.org/wiki/The_Women_(Hannah_novel)](https://en.wikipedia.org/wiki/The_Women_(Hannah_novel))  
+
+Review by [Beatriz Williams](): [nytimes.com/2024/02/01/.../the-women-kristin-hannah.html](https://www.nytimes.com/2024/02/01/books/review/the-women-kristin-hannah.html)  
+Kirkus Reviews: [kirkusreviews.com/.../the-women-hannah/](https://www.kirkusreviews.com/book-reviews/kristin-hannah/the-women-hannah/)  
+Review by Alice Cary: [bookpage.com/.../the-women-kristin-hannah-book-review/](https://www.bookpage.com/reviews/the-women-kristin-hannah-book-review/)  
+
+
+</details>
+
+
 <details><summary><a name="the_wordy_shipmates_sarah_vowell"></a>The Wordy Shipmates. By Sarah Vowell, 2008</summary>
 
 ### The Wordy Shipmates (07:15)  
@@ -6856,27 +6876,6 @@ Reading Notes:
 On the calculation of volume.  
 Brian & James  
 The_Immortals_Chapter_One_
-
-
-<details>
-<summary><a name="the_women_by_kristin_hannah"></a>The Women -- A Novel. By Kristin Hannah. 2024  </summary>
-
-### The Women -- A Novel. ()  
-Audio: https://www.overdrive.com/media/9852641/the-women  
-eBook: https://www.overdrive.com/media/9768977/the-women  
-By [Kristin Hannah](https://en.wikipedia.org/wiki/Kristin_Hannah) and on [her site](https://kristinhannah.com/about-kristin-bio/) (1960 – )  
-
-
-Reading Notes: This is a [historical fiction](https://en.wikipedia.org/wiki/Historical_fiction) novel centered around Frances "Frankie" McGrath, a young nurse from a well-off Southern California family who enlists in the [United States Army Nurse Corps](https://en.wikipedia.org/wiki/United_States_Army_Nurse_Corps) and serves during the [Vietnam War](https://en.wikipedia.org/wiki/Vietnam_War). *Frankie* arrives in Vietnam a naive, inexperienced nursing school graduate, and is trained (often literally *under fire*) into a skilled trauma and surgical nurse by two seasoned nurses Ethel and Barb and by doctors who recognize her desire to learn and to serve.  There is a lot of chaos and gore along the way through her initial enlistment and volunteering for another year.  She also has two ill-fated romances before returning back to her home in Southern California -- where nobody wants to hear about her experience in Vietnam. She has the support of Ethel and Barb, and later hew parents, as she deals with post-traumatic stress disorder, addiction and depression.  The liar Rey and the doctor Henry add extreme complications.  
-
-Wikipedia Summary: [wikipedia.org/wiki/The_Women_(Hannah_novel)](https://en.wikipedia.org/wiki/The_Women_(Hannah_novel))  
-
-Review by [Beatriz Williams](): [nytimes.com/2024/02/01/.../the-women-kristin-hannah.html](https://www.nytimes.com/2024/02/01/books/review/the-women-kristin-hannah.html)  
-Kirkus Reviews: [kirkusreviews.com/.../the-women-hannah/](https://www.kirkusreviews.com/book-reviews/kristin-hannah/the-women-hannah/)  
-Review by Alice Cary: [bookpage.com/.../the-women-kristin-hannah-book-review/](https://www.bookpage.com/reviews/the-women-kristin-hannah-book-review/)  
-
-
-</details>
 
 
 <details>
