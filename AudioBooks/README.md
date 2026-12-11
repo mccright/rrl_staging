@@ -6924,7 +6924,7 @@ Audio: https://www.overdrive.com/media/1139045/the-darwin-elevator
 eBook: https://www.overdrive.com/media/1223716/the-darwin-elevator  
 By [Jason M. Hough](https://www.jasonhough.com/#About)  ( – )  
 
-Reading Notes:   
+Reading Notes: In this high [action](https://en.wikipedia.org/wiki/Action_fiction) [thriller](https://en.wikipedia.org/wiki/Thriller_(genre)) an alien plague has ravaged Earth except for a small area around the base of an alien-provided [space elevator](https://en.wikipedia.org/wiki/Space_elevator) in [Darwin, Austrailia](https://en.wikipedia.org/wiki/Darwin,_Northern_Territory). A very small number of humans are immune to the plague. In this story, an immune *tough guy* professional scrounger races to understand what is happening when some features of that that space elevator begins to intermittently fail and finds a conspiracy to control information about the aliens and new knowledge about their expected return.  
 
 Wikipedia Summary: [wikipedia.org/wiki/The_Dire_Earth_Cycle](https://en.wikipedia.org/wiki/The_Dire_Earth_Cycle#The_Darwin_Elevator)  
 [Overdrive Summary](https://www.overdrive.com/media/1139045/the-darwin-elevator):  
