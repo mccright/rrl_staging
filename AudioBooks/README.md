@@ -48,7 +48,7 @@ The audio book has a relatively extensive cast of presenters and content.  See t
 
 [1619 Project Site Summary](https://1619books.com/):  
 >In late August 1619, a ship arrived in the British colony of Virginia bearing a cargo of twenty to thirty people stolen from Africa. Their arrival led to the barbaric and unprecedented system of American chattel slavery that would last for the next 250 years. This is sometimes referred to as the country’s original sin, but it is more than that: It is the source of so much that still defines the United States.  
->The New York Times Magazine’s award-winning “1619 Project” issue reframed our understanding of American history by placing slavery and its continuing legacy at the center of our national narrative. This new book substantially expands on that work, weaving together eighteen essays that explore the legacy of slavery in present-day America with thirty-six poems and works of fiction that illuminate key moments of oppression, struggle, and resistance. The essays show how the inheritance of 1619 reaches into every part of contemporary American society, from politics, music, diet, traffic, and citizenship to capitalism, religion, and our democracy itself.  
+>The New York Times Magazine’s award-winning "1619 Project" issue reframed our understanding of American history by placing slavery and its continuing legacy at the center of our national narrative. This new book substantially expands on that work, weaving together eighteen essays that explore the legacy of slavery in present-day America with thirty-six poems and works of fiction that illuminate key moments of oppression, struggle, and resistance. The essays show how the inheritance of 1619 reaches into every part of contemporary American society, from politics, music, diet, traffic, and citizenship to capitalism, religion, and our democracy itself.  
 >This is a book that speaks directly to our current moment, contextualizing the systems of race and caste within which we operate today. It reveals long-glossed-over truths around our nation’s founding and construction—and the way that the legacy of slavery did not end with emancipation, but continues to shape contemporary American life.  
 
 On Wikipedia see: [The 1619 Project](https://en.wikipedia.org/wiki/The_1619_Project) and "[The 1619 Project: A New Origin Story](https://en.wikipedia.org/wiki/The_1619_Project:_A_New_Origin_Story)."  
@@ -571,7 +571,7 @@ Audio: https://www.overdrive.com/media/10971475/the-antidote
 eBook: https://www.overdrive.com/media/10908992/the-antidote  
 By [Karen Russell](https://en.wikipedia.org/wiki/Karen_Russell) and [at her site](https://www.karenrussellauthor.com/about)  (1981 – )  
 
-Reading Notes: Ron Charles described "The Antidote" as "[dazzlingly original and ambitious](https://wapo.st/3XS0r2D)."  I couldn't agree more. The action takes place in South Central [Nebraska](https://en.wikipedia.org/wiki/Nebraska) between the [Republican](https://en.wikipedia.org/wiki/Republican_River) and [Platte](https://en.wikipedia.org/wiki/Platte_River) rivers between the 1870s and the mid-1930s, including in the fictional town of Uz.  There are a number of narrators in this historical novel -- Antonina Teresa Rossi (AKA, "The Antidote"), a prairie witch who acts as a bank or “vault” for anything local residents want to forget(*but may want to retrieve*), Asphodel “Dell” Oletsky, an orphan, a high school age basketball player (*and much more*), Harp Oletsky, farmer and Dell's Uncle & guardian, son of Polish peasants who emigrated to the U.S. in the late 19th century to become farmers in [Nebraska](https://en.wikipedia.org/wiki/Nebraska) (*displacing Native Americans*), Cleo Allfrey, a Black photographer, sent by the [New Deal](https://en.wikipedia.org/wiki/New_Deal) [Resettlement Administration](https://en.wikipedia.org/wiki/Resettlement_Administration) to document farm life, a [scarecrow](https://en.wikipedia.org/wiki/Scarecrow) and a mother cat.  Parallel threads of racism, cultural genocide, morality policing, corruption, violence and waste lead the characters to each other and begin the next phases of their lives.  
+Reading Notes: Ron Charles described "The Antidote" as "[dazzlingly original and ambitious](https://wapo.st/3XS0r2D)."  I couldn't agree more. The action takes place in South Central [Nebraska](https://en.wikipedia.org/wiki/Nebraska) between the [Republican](https://en.wikipedia.org/wiki/Republican_River) and [Platte](https://en.wikipedia.org/wiki/Platte_River) rivers between the 1870s and the mid-1930s, including in the fictional town of Uz.  There are a number of narrators in this historical novel -- Antonina Teresa Rossi (AKA, "The Antidote"), a prairie witch who acts as a bank or "vault" for anything local residents want to forget(*but may want to retrieve*), Asphodel "Dell" Oletsky, an orphan, a high school age basketball player (*and much more*), Harp Oletsky, farmer and Dell's Uncle & guardian, son of Polish peasants who emigrated to the U.S. in the late 19th century to become farmers in [Nebraska](https://en.wikipedia.org/wiki/Nebraska) (*displacing Native Americans*), Cleo Allfrey, a Black photographer, sent by the [New Deal](https://en.wikipedia.org/wiki/New_Deal) [Resettlement Administration](https://en.wikipedia.org/wiki/Resettlement_Administration) to document farm life, a [scarecrow](https://en.wikipedia.org/wiki/Scarecrow) and a mother cat.  Parallel threads of racism, cultural genocide, morality policing, corruption, violence and waste lead the characters to each other and begin the next phases of their lives.  
 My wife and I listened to this book on a long drive West (*Iowa, Nebraska, Kansas & plains Colorado*) and it was a good fit.  
 See one or more of the reviews below for more...  
 
@@ -652,7 +652,7 @@ Reading Notes: I lived through the period covered in this book and was reminded 
 
 Presentation by Rhodes on Arsenals of Folly, November 1, 2007, [C-SPAN](https://www.c-span.org/video/?202128-1/arsenals-folly)  
 [OverDrive Summary](https://www.overdrive.com/media/148008/arsenals-of-folly):  
->In a narrative that moves like a thriller, Rhodes sheds light on the Reagan administration’s unprecedented arms buildup in the early 1980s, as well as the arms-reduction campaign that followed, and Reagan’s famous 1986 summit meeting with Gorbachev. Rhodes’s detailed exploration of events of this time constitutes a prehistory of the neoconservatives, demonstrating that the manipulation of government and public opinion with fake intelligence and threat inflation that the administration of George W. Bush has used to justify the current “war on terror” and the disastrous invasion of Iraq were developed and applied in the Reagan era and even before.  Drawing on personal interviews with both Soviet and U.S. participants, and on a wealth of new documentation, memoir literature, and oral history that has become available only in the past ten years, Rhodes recounts what actually happened in the final years of the Cold War that led to its dramatic end. The story is new, compelling, and continually surprising -– a revelatory re-creation of a hugely important era of our recent history.  
+>In a narrative that moves like a thriller, Rhodes sheds light on the Reagan administration’s unprecedented arms buildup in the early 1980s, as well as the arms-reduction campaign that followed, and Reagan’s famous 1986 summit meeting with Gorbachev. Rhodes’s detailed exploration of events of this time constitutes a prehistory of the neoconservatives, demonstrating that the manipulation of government and public opinion with fake intelligence and threat inflation that the administration of George W. Bush has used to justify the current "war on terror" and the disastrous invasion of Iraq were developed and applied in the Reagan era and even before.  Drawing on personal interviews with both Soviet and U.S. participants, and on a wealth of new documentation, memoir literature, and oral history that has become available only in the past ten years, Rhodes recounts what actually happened in the final years of the Cold War that led to its dramatic end. The story is new, compelling, and continually surprising -– a revelatory re-creation of a hugely important era of our recent history.  
 
 </details>
 
@@ -995,7 +995,7 @@ Audio: https://www.overdrive.com/media/2557117/barsk
 eBook: https://www.overdrive.com/media/2229358/barsk  
 By [By Lawrence M. Schoen](https://en.wikipedia.org/wiki/Lawrence_M._Schoen) and on [lawrencemschoen.com](http://www.lawrencemschoen.com/biography/)  (1959 – )  
 
-Reading Notes: This is an interesting story that occurs in a sci-fi wrapper (*the storyline depends on some well-integrated sci-fi "science"*), but it also probes the nature of prejudice, greed, hate, friendship, self-awareness, ethics, culture & social norms and much more. The author's *story-telling* drew me in and kept me engaged.  In the distant future "the Alliance" -- a hundred or more different highly advanced anthropomorphic mammal species (*think: elephant, otter, domestic dog, cheetah, bear, prairie dog, panda, sloth, yak, etc.*) -- elephants or "Fants" occupy planet Barsk and are an outcast race.  Fants control the secret manufacture of "koph" a drug that enables a small minority of users (*Speakers*) to converse with the dead. The storyline starts as we learn that someone or some peoples are attempting to learn how to make koph and are willing to use extreme measures to gain that knowledge. On Barsk, Fant Jorl ben Tral is a historian and a Speaker knows his best friend Arlo recently committed suicide.  Jorl is a mentor/friend of his dead friend's 6 year old son Pizlo ben Arlo, who is shunned as an “abomination” by the rest of the Fants because of his albinism & other health issues.  Fant discovers that some people who where thought to be recently dead cannot summoned by a Speaker -- which should not be...  If you want to learn more about the story -- including spoilers -- see the reviews linked below.  
+Reading Notes: This is an interesting story that occurs in a sci-fi wrapper (*the storyline depends on some well-integrated sci-fi "science"*), but it also probes the nature of prejudice, greed, hate, friendship, self-awareness, ethics, culture & social norms and much more. The author's *story-telling* drew me in and kept me engaged.  In the distant future "the Alliance" -- a hundred or more different highly advanced anthropomorphic mammal species (*think: elephant, otter, domestic dog, cheetah, bear, prairie dog, panda, sloth, yak, etc.*) -- elephants or "Fants" occupy planet Barsk and are an outcast race.  Fants control the secret manufacture of "koph" a drug that enables a small minority of users (*Speakers*) to converse with the dead. The storyline starts as we learn that someone or some peoples are attempting to learn how to make koph and are willing to use extreme measures to gain that knowledge. On Barsk, Fant Jorl ben Tral is a historian and a Speaker knows his best friend Arlo recently committed suicide.  Jorl is a mentor/friend of his dead friend's 6 year old son Pizlo ben Arlo, who is shunned as an "abomination" by the rest of the Fants because of his albinism & other health issues.  Fant discovers that some people who where thought to be recently dead cannot summoned by a Speaker -- which should not be...  If you want to learn more about the story -- including spoilers -- see the reviews linked below.  
 
 Author's Summary: http://www.lawrencemschoen.com/the-universe-of-barsk/  
 Review by Bill Capossere and Marion Deeds: https://fantasyliterature.com/reviews/barsk/  
@@ -1261,7 +1261,7 @@ By [Kakuzō Okakura](https://en.wikipedia.org/wiki/Okakura_Kakuz%C5%8D) (1862 - 
 Reader's Notes:  
 This is an interesting book.  See the Wikipedia and Teixeria reviews below...  
 Librivox Summary:  
->The Book of Tea is as much about philosophy, religion and art as it is about a drink made with dried leaves in boiling water. It traces the development of tea into teaism. The author's first paragraph summarizes the whole book:  “Tea began as a medicine and grew into a beverage. In China, in the eighth century, it entered the realm of poetry as one of the polite amusements. The fifteenth century saw Japan ennoble it into a religion of aestheticism--Teaism. Teaism is a cult founded on the adoration of the beautiful among the sordid facts of everyday existence. It inculcates purity and harmony, the mystery of mutual charity, the romanticism of the social order. It is essentially a worship of the Imperfect, as it is a tender attempt to accomplish something possible in this impossible thing we know as life.”  The author shows that the philosophy of Teaism, which was developed from Japanese Zen Buddhist teachings, actually has deeper roots in Chinese Confucianism and Taoism as well.  After its publication in 1906 The Book of Tea provided a window into Japanese culture, and furthered a better understanding and appreciation of the philosophy behind minimalism in Japanese art, architecture, design and living. ([Summary by CliveCatterall](https://librivox.org/the-book-of-tea-by-kakuzo-okakura-2/))  
+>The Book of Tea is as much about philosophy, religion and art as it is about a drink made with dried leaves in boiling water. It traces the development of tea into teaism. The author's first paragraph summarizes the whole book:  "Tea began as a medicine and grew into a beverage. In China, in the eighth century, it entered the realm of poetry as one of the polite amusements. The fifteenth century saw Japan ennoble it into a religion of aestheticism--Teaism. Teaism is a cult founded on the adoration of the beautiful among the sordid facts of everyday existence. It inculcates purity and harmony, the mystery of mutual charity, the romanticism of the social order. It is essentially a worship of the Imperfect, as it is a tender attempt to accomplish something possible in this impossible thing we know as life."  The author shows that the philosophy of Teaism, which was developed from Japanese Zen Buddhist teachings, actually has deeper roots in Chinese Confucianism and Taoism as well.  After its publication in 1906 The Book of Tea provided a window into Japanese culture, and furthered a better understanding and appreciation of the philosophy behind minimalism in Japanese art, architecture, design and living. ([Summary by CliveCatterall](https://librivox.org/the-book-of-tea-by-kakuzo-okakura-2/))  
 Wikipedia Summary: https://en.wikipedia.org/wiki/The_Book_of_Tea  
 Review by Leo Teixeira: https://teixeiras.medium.com/live-in-the-present-with-the-ancient-tradition-of-teaism-ef5016b429cc  
 
@@ -1507,7 +1507,7 @@ Translated by [Ellen Marriage]() (1865 - 1946)
 
 Reading Notes: This story is one way to enhance any study of revolution and civil war in France, and more generally of French history.  Reading by Bruce Pirie makes this an enjoyable audio experience as well.  I assume that for some, there are issues with 18th/19th century female stereotypes and related derogatory terms.  
 Summary on Librivox:  
->“The Chouans” (1829) was the first novel published under Balzac's own name (rather than a pen-name). It became the first book in the great work of his lifetime  --  the novel series titled “The Human Comedy.”  Balzac was impressed by the writings of Sir Walter Scott. Scott made Scottish history come alive by creating fictions that used real history as backdrop. Balzac's novel is set in 1799  --  the year that Napoleon became First Consul of France. In the far west of France (i.e., Brittany), anti-revolutionary sentiment still simmered. The Chouans were a rustic guerrilla militia who wanted to undo the French Revolution and restore the old Bourbon monarchy. Pitted against them were the forces of the new Republic and its military (“the Blues”). Balzac researched this historical period as well as living conditions for Bretons of that time, then wove into the actual history his own fictional account of a romance between lovers from opposite factions in the dispute.  In “The Chouans,” we see an early and influential example of “historical fiction,” a genre which blossomed in popularity during the 1800s, and remains popular in today's novels and films. [Summary by Bruce Pirie](https://librivox.org/the-chouans-version-2-by-honore-de-balzac/)  
+>"The Chouans" (1829) was the first novel published under Balzac's own name (rather than a pen-name). It became the first book in the great work of his lifetime  --  the novel series titled "The Human Comedy."  Balzac was impressed by the writings of Sir Walter Scott. Scott made Scottish history come alive by creating fictions that used real history as backdrop. Balzac's novel is set in 1799  --  the year that Napoleon became First Consul of France. In the far west of France (i.e., Brittany), anti-revolutionary sentiment still simmered. The Chouans were a rustic guerrilla militia who wanted to undo the French Revolution and restore the old Bourbon monarchy. Pitted against them were the forces of the new Republic and its military ("the Blues"). Balzac researched this historical period as well as living conditions for Bretons of that time, then wove into the actual history his own fictional account of a romance between lovers from opposite factions in the dispute.  In "The Chouans," we see an early and influential example of "historical fiction," a genre which blossomed in popularity during the 1800s, and remains popular in today's novels and films. [Summary by Bruce Pirie](https://librivox.org/the-chouans-version-2-by-honore-de-balzac/)  
 
 </details>  
 
@@ -1826,7 +1826,7 @@ I read this book in late 2026 while President [Donald Trump](https://en.wikipedi
 
 Wikipedia Summary: [wikipedia.org/wiki/Darkwater:_Voices_from_Within_the_Veil](https://en.wikipedia.org/wiki/Darkwater:_Voices_from_Within_the_Veil)  
 [Librivox Summary](https://librivox.org/darkwater-voices-from-within-the-veil-by-w-e-b-du-bois/):  
->W. E. B. Du Bois, one of the greatest voices of the American experience, was born just after the end of the Civil War, was the first black American to earn a Ph.D. from Harvard, founded the NAACP in 1909, and lived to the beginnings of the modern civil rights movement in the early 1960s. In the middle of his long life, he published Darkwater: Voices from Within the Veil, a deeply thoughtful reflection on how black Americans were still struggling under the weight of Jim Crow and backlash from Reconstruction. He writes lyrically on the common bonds of working-people, the importance of education and the care of the nation’s children, and considers the future of American democracy, recently challenged by the surveillance, repression and racial discrimination of the Wilson Administration, the strains of the First World War and the widening inequality of the post-war boom. Du Bois died in 1963, and was honored by then-Vice President Lyndon Johnson during the March on Washington, the same event at which Dr. Martin Luther King delivered his “I Have a Dream” speech. The book is considered the first of Du Bois's three autobiographies and was followed by Dusk of Dawn: An Autobiography of a Race Concept, and The Autobiography of W. E. B. Du Bois: A Soliloquy on Viewing My Life from the Last Decade of its First Century. - Summary by Tom Shoesmith  
+>W. E. B. Du Bois, one of the greatest voices of the American experience, was born just after the end of the Civil War, was the first black American to earn a Ph.D. from Harvard, founded the NAACP in 1909, and lived to the beginnings of the modern civil rights movement in the early 1960s. In the middle of his long life, he published Darkwater: Voices from Within the Veil, a deeply thoughtful reflection on how black Americans were still struggling under the weight of Jim Crow and backlash from Reconstruction. He writes lyrically on the common bonds of working-people, the importance of education and the care of the nation’s children, and considers the future of American democracy, recently challenged by the surveillance, repression and racial discrimination of the Wilson Administration, the strains of the First World War and the widening inequality of the post-war boom. Du Bois died in 1963, and was honored by then-Vice President Lyndon Johnson during the March on Washington, the same event at which Dr. Martin Luther King delivered his "I Have a Dream" speech. The book is considered the first of Du Bois's three autobiographies and was followed by Dusk of Dawn: An Autobiography of a Race Concept, and The Autobiography of W. E. B. Du Bois: A Soliloquy on Viewing My Life from the Last Decade of its First Century. - Summary by Tom Shoesmith  
 
 
 </details>
@@ -1857,7 +1857,7 @@ By [Paul L. Briand, Jr.](https://library.unh.edu/find/archives/collections/paul-
 
 Reading Notes: Even though the author seems to have written some historical fiction -- for example in some of the passages about Earhart's childhood experiences -- This biography *adds some "detail" to* my previously vague awareness of Amelia Earhart's life.  See the [Librivox Summary](https://librivox.org/daughter-of-the-sky-the-story-of-amelia-earhart-by-paul-l-briand-jr/) for a more complete summary.  
 
-Librivox Summary: This is an engaging biography of the renowned aviator. In his introduction, Briand says, "Amelia Earhart was one of America’s great heroines; her life was in many ways unique. She was one of a kind, and the fabric of her life was woven of strands that are rarely produced: she had an insatiable curiosity about everything in life -- ideas, books, people, places, mechanical things; she loved all kinds of sports and games, especially those “only for boys”; she fidgeted with an implacable unrest to experiment, to try new things; she teemed with a zest for living, paradoxically entwined with a gnawing and pervasive longing to be alone; and, finally, she brooded with a fatalism toward death, which she met with a tremendous will to live." - Summary by Ciufi Galeazzi.  
+Librivox Summary: This is an engaging biography of the renowned aviator. In his introduction, Briand says, "Amelia Earhart was one of America’s great heroines; her life was in many ways unique. She was one of a kind, and the fabric of her life was woven of strands that are rarely produced: she had an insatiable curiosity about everything in life -- ideas, books, people, places, mechanical things; she loved all kinds of sports and games, especially those "only for boys"; she fidgeted with an implacable unrest to experiment, to try new things; she teemed with a zest for living, paradoxically entwined with a gnawing and pervasive longing to be alone; and, finally, she brooded with a fatalism toward death, which she met with a tremendous will to live." - Summary by Ciufi Galeazzi.  
 
 </details>
 
@@ -1922,7 +1922,7 @@ Another unfortunate choice is the author's attempt to suggest *high-tech moderni
 
 Wikipedia Summarp: [wikipedia.org/wiki/List_of_novels_by_Lincoln_Child#Deep_Storm_(2007)](https://en.wikipedia.org/wiki/List_of_novels_by_Lincoln_Child#Deep_Storm_(2007))  
 Overdrive Summary:  
->Former naval doctor Peter Crane is urgently summoned to a remote oil platform in the North Atlantic to help diagnose a bizarre medical condition spreading through the rig. But when he arrives, Crane learns that the real trouble lies far below–on “Deep Storm,” a stunningly advanced science research facility built two miles beneath the surface on the ocean floor. The top-secret structure has been designed for one purpose: to excavate a recently discovered undersea site that may hold the answers to a mystery steeped in centuries of myth and speculation.  Sworn to secrecy, Dr. Crane descends to Deep Storm. A year earlier, he is told, routine drilling uncovered the remains of mankind’s most sophisticated ancient civilization: the legendary Atlantis. But now that the site is being excavated, a series of disturbing illnesses has begun to affect the operation. As Crane is indoctrinated into the strange world of Deep Storm and commences his investigation, he begins to suspect that the covert facility conceals something more complicated than a medical mystery. The discovery of Atlantis might, in fact, be a cover for something far more sinister . . . and deadly.  
+>Former naval doctor Peter Crane is urgently summoned to a remote oil platform in the North Atlantic to help diagnose a bizarre medical condition spreading through the rig. But when he arrives, Crane learns that the real trouble lies far below–on "Deep Storm," a stunningly advanced science research facility built two miles beneath the surface on the ocean floor. The top-secret structure has been designed for one purpose: to excavate a recently discovered undersea site that may hold the answers to a mystery steeped in centuries of myth and speculation.  Sworn to secrecy, Dr. Crane descends to Deep Storm. A year earlier, he is told, routine drilling uncovered the remains of mankind’s most sophisticated ancient civilization: the legendary Atlantis. But now that the site is being excavated, a series of disturbing illnesses has begun to affect the operation. As Crane is indoctrinated into the strange world of Deep Storm and commences his investigation, he begins to suspect that the covert facility conceals something more complicated than a medical mystery. The discovery of Atlantis might, in fact, be a cover for something far more sinister . . . and deadly.  
 
 
 </details>
@@ -1982,7 +1982,7 @@ eBook: https://www.overdrive.com/media/9580719/democracy-awakening
 By [Heather Cox Richardson](https://en.wikipedia.org/wiki/Heather_Cox_Richardson)  (1962 – )  
 
 Reading Notes: HCR argues that we need to reclaim a democratic narrative of American history, to re-invest democracy into the language of government and governing, and to dismantle the structures and processes of Christian Nationalism and authoritarianism that have infested the Republican party and the broader Trump base.  
-The first section of the book starts with “Undermining America,” which explores the role of race, class and global events in shaping how Americans viewed their government and elected parties to lead it up to the start of the 2016 election cycle. (*Thank you [Dr. Keisha L. Hoerrner for most of this sentence](https://www.ejournalofpublicaffairs.org/book-review-democracy-awakening-notes-on-the-state-of-america/)*)  
+The first section of the book starts with "Undermining America," which explores the role of race, class and global events in shaping how Americans viewed their government and elected parties to lead it up to the start of the 2016 election cycle. (*Thank you [Dr. Keisha L. Hoerrner for most of this sentence](https://www.ejournalofpublicaffairs.org/book-review-democracy-awakening-notes-on-the-state-of-america/)*)  
 Part two summarizes how the Trump-45 administration was able to normalize the language and priorities of authoritarianism across its base, into the Republican party, and into many threads of its executive activities, while constructing an alternative U.S. history.  It ties that transformation to Trump's "[Big Lie](https://en.wikipedia.org/wiki/Big_lie)" [about the outcome of the 2020 presidential election](https://en.wikipedia.org/wiki/Big_lie#Donald_Trump's_false_claims_of_a_stolen_election), and builds a foundation for Trump's January 6th attempt to murder U.S. electoral democracy.  
 Part three is a fantastic short summary of American history. It is worth reading even without the first two sections.  
 It includes quotes about Hitler’s manipulation of his followers from a report "A Psychological Analysis Of Adolph Hitler His Life And Legend" [From the [CIA Reading Room](https://www.cia.gov/readingroom/) page 46, search for document number: 02571145] written in 1942/1943 by [Walter C. Langer](https://en.wikipedia.org/wiki/Walter_Charles_Langer), Henry A. Murray, Ernst Kris And Bertram D. Lewin after World War II for the [OSS](https://en.wikipedia.org/wiki/Office_of_Strategic_Services) (*think [CIA](https://en.wikipedia.org/wiki/Central_Intelligence_Agency)*):  
@@ -2027,7 +2027,7 @@ By [Nick Hornby](https://en.wikipedia.org/wiki/Nick_Hornby)  (1957 – )
 Reading Notes: The author explores the lives of two prolific creative geniuses, [Prince](https://en.wikipedia.org/wiki/Prince_(musician)) and [Dickens](https://en.wikipedia.org/wiki/Charles_Dickens).  It is an essay about two creative giants by a creative professional. This is a good listen.  
 
 From the Overdrive Summary:  
->Examining the two artists’ personal tragedies, social statuses, boundless productivity, and other parallels, both humorous and haunting, Hornby shows how these two unlikely men from different centuries “lit up the world.” In the process, he creates a lively, stimulating rumination on the creativity, flamboyance, discipline, and soul it takes to produce great art.  
+>Examining the two artists’ personal tragedies, social statuses, boundless productivity, and other parallels, both humorous and haunting, Hornby shows how these two unlikely men from different centuries "lit up the world." In the process, he creates a lively, stimulating rumination on the creativity, flamboyance, discipline, and soul it takes to produce great art.  
 
 </details>
 
@@ -2322,7 +2322,7 @@ Publisher's Description:
 
 >In authoritarian countries, critical examination of those nations’ history and traditions is discouraged if not an outright danger to those who do it. And it is no accident that local and global institutions of education have become a battleground, where learning and efforts to upend a hierarchal status quo can be put to end by coercion and threats of violence. Democracies entrust schools and universities to preserve a common memory of positive change, generated by protests, social movements, and rebellions. The authoritarian right must erase this history, and, along with it, the very practice of critical inquiry that has so often been the engine of future progress.  
 
->In Erasing History, Yale professor of philosophy Jason Stanley exposes the true danger of the authoritarian right’s attacks on education, identifies their key tactics and funders, and traces their intellectual roots. He illustrates how fears of a fascist future have metastasized, from hypothetical threat to present reality. And with his “urgent, piercing, and altogether brilliant” (Johnathan M. Metzi, author of What We’ve Become) insight, he illustrates that hearts and minds are won in our schools and universities -- places that democratic societies across the world are now ill-prepared to defend against the fascist assault currently underway.  
+>In Erasing History, Yale professor of philosophy Jason Stanley exposes the true danger of the authoritarian right’s attacks on education, identifies their key tactics and funders, and traces their intellectual roots. He illustrates how fears of a fascist future have metastasized, from hypothetical threat to present reality. And with his "urgent, piercing, and altogether brilliant" (Johnathan M. Metzi, author of What We’ve Become) insight, he illustrates that hearts and minds are won in our schools and universities -- places that democratic societies across the world are now ill-prepared to defend against the fascist assault currently underway.  
 
 Review by [Alan Singer](https://alansinger.net/about/): [https://teachingsocialstudies.org/.../book-review-erasing-history...](https://teachingsocialstudies.org/2025/05/27/book-review-erasing-history-how-fascists-rewrite-the-past-to-control-the-future-by-jason-stanley/)
 Review by [Lorraine Berry]():  [https://www.latimes.com/...erasing-history-jason-stanley-book-review](https://www.latimes.com/opinion/story/2024-09-13/on-freedom-timothy-snyder-erasing-history-jason-stanley-book-review)  
@@ -3104,7 +3104,7 @@ Reading Notes: Central characters in this story include an immoral U.S. Presiden
 Notable quote:  "I prefer not to."  
 
 ```
-Belka “Walli” Beckwith U.S. Navy officer, fighter pilot and astronaut  
+Belka "Walli" Beckwith U.S. Navy officer, fighter pilot and astronaut  
 Vasily Zhirov, Russian cosmonaut & ISS station commander  
 Yulian Lebedev, Russian cosmonaut  
 Lee Jasper, U.S. Navy officer, fighter pilot and NASA Capcom engineer  
@@ -3620,7 +3620,7 @@ Other works by R.B. Mowat at the U.Penn. Online Books Page: http://onlinebooks.l
 Reading Notes: A narrowly focussed history of select leaders and select wars primarily in Germany, Italy, France and Constantinople between 1254-1494. Within its limited scope, it is an easy way to get a little context about some of the major "political" personalities and conflicts during this period in Western Europe.  It is not a resource for learning much about "life on the ground" for the overwhelming majority of people in this period.  As an audio experience, this book is also a pleasure thanks to the excellent narration by Dr. Pamela Nagami.  
 
 Librivox Summary: 
->The Scottish historian, Robert Balmain Mowat writes, “When this period opens one of the finest epochs in German history had just closed, and a time of confusion begun.” With the death of the Emperor Frederick II, Germany’s many feudal territories became practically hereditary sovereignties, her Free Imperial Cities almost independent states. But within the walls of these city-states, as in their Italian counterparts, commercial life flourished. During this period the Great Schism divided Christendom and was with infinite difficulty resolved. This was the age of Dante, Boccaccio, and Petrarch, of the Hundred Years’ War, of the rise of Spain, and of the Turkish conquest of Constantinople. (Summary by Pamela Nagami, M.D.)  
+>The Scottish historian, Robert Balmain Mowat writes, "When this period opens one of the finest epochs in German history had just closed, and a time of confusion begun." With the death of the Emperor Frederick II, Germany’s many feudal territories became practically hereditary sovereignties, her Free Imperial Cities almost independent states. But within the walls of these city-states, as in their Italian counterparts, commercial life flourished. During this period the Great Schism divided Christendom and was with infinite difficulty resolved. This was the age of Dante, Boccaccio, and Petrarch, of the Hundred Years’ War, of the rise of Spain, and of the Turkish conquest of Constantinople. (Summary by Pamela Nagami, M.D.)  
 
 </details>
 
@@ -3674,7 +3674,7 @@ Wikipedia Summary: https://en.wikipedia.org/wiki/Legacy_of_Ashes_(book)
 
 Review by [Evan Thomas](https://en.wikipedia.org/wiki/Evan_Thomas): [https://www.nytimes.com/2007/07/22/books/review/Thomas-t.html](https://www.nytimes.com/2007/07/22/books/review/Thomas-t.html?unlocked_article_code=1.fE8.D9kh.pXMcMdSB7u1-&smid=url-share)
 
-CIA Statement on “Legacy of Ashes:” [https://web.archive.org...https://www.cia.gov/.../legacy-of-ashes.html](https://web.archive.org/web/20080109055832/https://www.cia.gov/news-information/press-releases-statements/press-release-archive-2007/legacy-of-ashes.html)  
+CIA Statement on "Legacy of Ashes:" [https://web.archive.org...https://www.cia.gov/.../legacy-of-ashes.html](https://web.archive.org/web/20080109055832/https://www.cia.gov/news-information/press-releases-statements/press-release-archive-2007/legacy-of-ashes.html)  
 
 CIA Historian Nicholas Dujmovic on "Legacy of Ashes:" [https://web.archive.org...https://www.cia.gov/...legacy-of-ashes.pdf](https://web.archive.org/web/20210119222226/https://www.cia.gov/static/49561e0c75f85cc633453c8d40888e94/legacy-of-ashes.pdf)
 
@@ -3775,7 +3775,7 @@ By Dexter C. Bloomer (1816 - 1900)
 Reader's Notes:  The fact that this is largely an edited (*by her husband*), lightly annotated collection of writings by Amelia Bloomer provides a unique, first hand account of her ideas and activities.  In addition to what you might expect (*temperance, experiments with new clothes, sufferage, and equality for women and men*) this volume includes some interesting first-hand accounts of travel in "the West" in the 1850s as well as life in Western Iowa in the mid 19th century.  
 
 Librivox Summary:  
->As Mrs. Bloomer was one of the pioneers in what is sometimes called the “Woman’s Movement,” it seems right that a record of her work should be placed in durable form. Such a record I have endeavored to set forth in the following pages. While giving a brief narrative of her life, I have also included, as being most satisfactory, quite extended extracts from her writings; and one of her lectures is printed in full. - [Summary by D. C. Bloomer (preface to book)](https://librivox.org/life-and-writings-of-amelia-bloomer-by-dexter-c-bloomer/)  
+>As Mrs. Bloomer was one of the pioneers in what is sometimes called the "Woman’s Movement," it seems right that a record of her work should be placed in durable form. Such a record I have endeavored to set forth in the following pages. While giving a brief narrative of her life, I have also included, as being most satisfactory, quite extended extracts from her writings; and one of her lectures is printed in full. - [Summary by D. C. Bloomer (preface to book)](https://librivox.org/life-and-writings-of-amelia-bloomer-by-dexter-c-bloomer/)  
 
 </details>
 
@@ -3998,7 +3998,7 @@ Audio: https://www.overdrive.com/media/9233704/the-making-of-another-major-motio
 eBook: https://www.overdrive.com/media/9236641/the-making-of-another-major-motion-picture-masterpiece  
 By [Tom Hanks](https://en.wikipedia.org/wiki/Tom_Hanks)  (1956 – )  
 
-Reading Notes: The story, told by Joe Shaw, creative writing teacher at Montana college and sometimes reviewer, includes the birth of the source material that inspires a writer-director to write his latest movie, “Knightshade: The Lathe of Firefall,” along with the making of that movie.  Most of the characters (*Bob Falls, Robby Andersen, Bill Johnson, Allicia (Al) Mac-Teer, Ynez Gonzalez-Cruz, Wren Lane, O.K. Bailey, and more*) throughout the book are -- at varying levels of depth -- treated by the author as *real people* and (*almost*) everyone surfaces enough kindness to support the story's forward motion.  As much as anything about this story, it was the economy of that *building-real-people*, with just-enough-detail-just-enough-backstory-and-no-more that I found attractive (*some may argue with the ...and-no-more*).  Learning a little about movie-making was also interesting.  Reviewer Ron Charles [identified](https://www.washingtonpost.com/books/2023/05/02/tom-hanks-novel-making-another-major-motion-picture-masterpiece/) “Making movies is about solving more problems than you cause” as one of the foundational principles outlined in this story.  Being one of those foundational *rules* for success in life -- this novel may, assuming some level of optimism and decency, pass along some important messages about living well.  
+Reading Notes: The story, told by Joe Shaw, creative writing teacher at Montana college and sometimes reviewer, includes the birth of the source material that inspires a writer-director to write his latest movie, "Knightshade: The Lathe of Firefall," along with the making of that movie.  Most of the characters (*Bob Falls, Robby Andersen, Bill Johnson, Allicia (Al) Mac-Teer, Ynez Gonzalez-Cruz, Wren Lane, O.K. Bailey, and more*) throughout the book are -- at varying levels of depth -- treated by the author as *real people* and (*almost*) everyone surfaces enough kindness to support the story's forward motion.  As much as anything about this story, it was the economy of that *building-real-people*, with just-enough-detail-just-enough-backstory-and-no-more that I found attractive (*some may argue with the ...and-no-more*).  Learning a little about movie-making was also interesting.  Reviewer Ron Charles [identified](https://www.washingtonpost.com/books/2023/05/02/tom-hanks-novel-making-another-major-motion-picture-masterpiece/) "Making movies is about solving more problems than you cause" as one of the foundational principles outlined in this story.  Being one of those foundational *rules* for success in life -- this novel may, assuming some level of optimism and decency, pass along some important messages about living well.  
 
 Review by [Ron Charles](https://www.washingtonpost.com/people/ron-charles/): [https://www.washingtonpost.com/.../tom-hanks-novel-making-another...](https://www.washingtonpost.com/books/2023/05/02/tom-hanks-novel-making-another-major-motion-picture-masterpiece/)  
 Review by [Alexandra Jacobs](https://www.nytimes.com/by/alexandra-jacobs): [https://www.nytimes.com/.../tom-hanks-the-making-of-another...](https://www.nytimes.com/2023/05/07/books/tom-hanks-the-making-of-another-major-motion-picture-masterpiece.html)  
@@ -4509,7 +4509,7 @@ Some major characters:
 * Kia, widow near Lake Chad with toddler son Naji risk everything in an effort to reach Europe for a new life -- her quest intersects with Abdul Haddad's cocaine tracking mission -- they become a couple.  
 
 [Overdrive Summary](https://www.overdrive.com/media/6070420/never):  
->“Every catastrophe begins with a little problem that doesn’t get fixed.” So says Pauline Green, president of the United States, in Follett’s nerve-racking drama of international tension.  A shrinking oasis in the Sahara Desert; a stolen US Army drone; an uninhabited Japanese island; and one country’s secret stash of deadly chemical poisons: all these play roles in a relentlessly escalating crisis.  Struggling to prevent the outbreak of world war are a young woman intelligence officer; a spy working undercover with jihadists; a brilliant Chinese spymaster; and Pauline herself, beleaguered by a populist rival for the next president election.  Never is an extraordinary novel, full of heroines and villains, false prophets and elite warriors, jaded politicians and opportunistic revolutionaries. It brims with cautionary wisdom for our times, and delivers a visceral, heart-pounding read that transports readers to the brink of the unimaginable.  
+>"Every catastrophe begins with a little problem that doesn’t get fixed." So says Pauline Green, president of the United States, in Follett’s nerve-racking drama of international tension.  A shrinking oasis in the Sahara Desert; a stolen US Army drone; an uninhabited Japanese island; and one country’s secret stash of deadly chemical poisons: all these play roles in a relentlessly escalating crisis.  Struggling to prevent the outbreak of world war are a young woman intelligence officer; a spy working undercover with jihadists; a brilliant Chinese spymaster; and Pauline herself, beleaguered by a populist rival for the next president election.  Never is an extraordinary novel, full of heroines and villains, false prophets and elite warriors, jaded politicians and opportunistic revolutionaries. It brims with cautionary wisdom for our times, and delivers a visceral, heart-pounding read that transports readers to the brink of the unimaginable.  
 
 Wikipedia Summary: [wikipedia.org/wiki/Never_(novel)](https://en.wikipedia.org/wiki/Never_(novel))  
 
@@ -4681,7 +4681,7 @@ By [Valentine Williams](https://en.wikipedia.org/wiki/Valentine_Williams)  (1883
 Reading Notes: This is another WWI British spy novel that screams its age and culture. The dialog is wooden and formulaic throughout. This genera is an acquired taste... Some of the key characters include:  
   * Arthur Mackwayte, dies early in the story...  
   * Barbara Mackwayte, daughter of Arthur Mackwayte and the Secret Service Chief's secretary.  
-  * Maurice Strangwise, Captain -- *Who is he really?* “Captain Strangwise has escaped from a prisoners’ of war camp in Germany, Major,” he said, “we’ve been trying to get hold of him for days! He’s the talk of London!” ..."I got rather struck on the lady (*Nur-el-Din*) when she was touring in Canada some years ago, and in fact I spent so much more money than I could afford on her that I had to discontinue the acquaintance. Then I met her here when I got away from Germany a month ago; she was lonely, so I took her about a bit. Okewood, I’m afraid I was rather indiscreet."  
+  * Maurice Strangwise, Captain -- *Who is he really?* "Captain Strangwise has escaped from a prisoners’ of war camp in Germany, Major," he said, "we’ve been trying to get hold of him for days! He’s the talk of London!" ..."I got rather struck on the lady (*Nur-el-Din*) when she was touring in Canada some years ago, and in fact I spent so much more money than I could afford on her that I had to discontinue the acquaintance. Then I met her here when I got away from Germany a month ago; she was lonely, so I took her about a bit. Okewood, I’m afraid I was rather indiscreet."  
   * Desmond Okewood, Brigade Major as gunner officer with Anglo-Irish parentage. The Secret Service arranged to have him 'killed in action' so he can *become*/impersonate Basil Bellward/Wolfgang Bruhl and hunt for German spies along with other targets of the British Secret Service.  
   * Desmond's brother Francis Okewood. "...serving on a German Staff somewhere at the back of Jerusalem the Golden."  
   * Nur-el-Din, spying for the Germans (*...along with her maid, a trim Frenchwoman, Nur-el-Din’s business manager 'Lazarro, alias Sacchetti alias Le Tardenois,' a fat, voluble Italian, Nur-el-Din's secretary, an olive-skinned South American youth in an evening coat with velvet collar, and Nur-el-Din's principal male dancer in a scanty Egyptian dress with grotesquely painted face.*)  
@@ -4757,7 +4757,7 @@ Wikipedia Summary: [wikipedia.org/.../One_Day,_Everyone_Will...](https://en.wiki
 Review by [Joe Stanek](https://thewarhorse.org/author/joe-stanek/): [chireviewofbooks.com/.../one-day-omar-el-akkad/](https://chireviewofbooks.com/2025/02/26/one-day-omar-el-akkad/)  
 Review by [Avram Alpert](https://www.avramalpert.com/): [dissentmagazine.org/.../moral-limits/](https://dissentmagazine.org/article/moral-limits/)  
 >"In (Omar El Akkad’s) youthful vision, Canada, and the West more broadly, had created a world order in which the ultimate mission was not only the safety and security of its own citizens, but the well-being of all humans -- even if the global society of nations had not yet succeeded in that aim."  
->More than the book itself, what appealed to his teenage self was the mere fact that he could ask the librarian where to find it and they didn’t even bat an eye. “I remember thinking,” he writes, “if this is all there is, it’s enough,” because the freedom to read promises a culture committed to “its own rights and freedoms and principles.”  
+>More than the book itself, what appealed to his teenage self was the mere fact that he could ask the librarian where to find it and they didn’t even bat an eye. "I remember thinking," he writes, "if this is all there is, it’s enough," because the freedom to read promises a culture committed to "its own rights and freedoms and principles."  
 
 </details>
 
@@ -5211,7 +5211,7 @@ Reading Notes: This is an exhaustive biography of [John Maynard Keynes](https://
 For anyone wondering *how did we get here?* or *how did this happen?* consider this book.  It provided a lot of new context for me.  
 
 [Kirkus Reviews](https://www.kirkusreviews.com/book-reviews/zachary-d-carter/the-price-of-peace-carter/):  
->Assessing his subject’s legacy, Carter asserts that Keynesianism “is not so much a school of economic thought as a spirit of radical optimism” that “was for a time synonymous with liberal internationalism -- the idea that shrewd, humane economic management could protect democracies from the siren songs of authoritarian demagogues and spread peace and prosperity around the globe.”  
+>Assessing his subject’s legacy, Carter asserts that Keynesianism "is not so much a school of economic thought as a spirit of radical optimism" that "was for a time synonymous with liberal internationalism -- the idea that shrewd, humane economic management could protect democracies from the siren songs of authoritarian demagogues and spread peace and prosperity around the globe."  
 
 ...*market forces* didn't prioritize humanitarian values -- didn't prioritize "*the good*" for all.  
 
@@ -5647,7 +5647,7 @@ By [George Bernard Shaw](https://en.wikipedia.org/wiki/George_Bernard_Shaw) (185
 
 Reading Notes:  If you have even a microscopic interest in 'Saint Joan' or Middle Ages France, this seems like an excellent little book (*maybe just an essay*).  It assumes that the reader understands some about mid-20th century Brittan and New York, but is still a pleasure in relative ignorance of both.  The reading by David Wales is a perfect match.  
 Summary from Librivox:  
->Saint Joan is a play by George Bernard Shaw about 15th-century French military figure Joan of Arc. Premiering in 1923, three years after her canonization by the Roman Catholic Church, the play reflects Shaw's belief that the people involved in Joan's trial acted according to what they thought was right. He wrote in his preface to the play: “There are no villains in the piece. Crime, like disease, is not interesting: it is something to be done away with by general consent, and that is all [there is] about it. It is what men do at their best, with good intentions, and what normal men and women find that they must and will do in spite of their intentions, that really concern us.” (Wikipedia) Modern British author, critic, poet, and broadcaster Clive James, commenting on a book that changed his mind, wrote: “George Bernard Shaw, his preface to Saint Joan. Reading that wonderful stretch of prose started me on the road to a more human version of Christianity: a road I like to think that I am still pursuing.” (The Guardian, 5 October 2019) [Summary by Wikipedia and David Wales](https://librivox.org/saint-joan-preface-by-george-bernard-shaw/)  
+>Saint Joan is a play by George Bernard Shaw about 15th-century French military figure Joan of Arc. Premiering in 1923, three years after her canonization by the Roman Catholic Church, the play reflects Shaw's belief that the people involved in Joan's trial acted according to what they thought was right. He wrote in his preface to the play: "There are no villains in the piece. Crime, like disease, is not interesting: it is something to be done away with by general consent, and that is all [there is] about it. It is what men do at their best, with good intentions, and what normal men and women find that they must and will do in spite of their intentions, that really concern us." (Wikipedia) Modern British author, critic, poet, and broadcaster Clive James, commenting on a book that changed his mind, wrote: "George Bernard Shaw, his preface to Saint Joan. Reading that wonderful stretch of prose started me on the road to a more human version of Christianity: a road I like to think that I am still pursuing." (The Guardian, 5 October 2019) [Summary by Wikipedia and David Wales](https://librivox.org/saint-joan-preface-by-george-bernard-shaw/)  
 
 </details>  
 
@@ -5853,7 +5853,7 @@ Reader's Notes:
 Unfortunately, the reader's performance in this recording was unique in a way that was almost *repulsive* to me (*it may not be so to you*)...  I listened to more than 10% of the book before giving up.  I may read the text.  
 
 Librivox Summary:  
->"Set against a backdrop of Prohibition-era New York, The Small Bachelor is the story of a young man from the West who is trying to be an artist, an older man from the East who wants to be a Westerner, his daughter who does not want to marry an English lord, her stepmother who wants her to, a policeman who wants to become a poet, a writer of pamphlets who says he “can make a poet out of two sticks and a piece of orange peel” if they follow his instructions carefully, and a young woman from the West who has become a fortune-teller. There are also several other characters with other motives, and a number of coincidences which bring them all together in various constellations of absurdity which depict the human condition at its finest." ([Summary by Zach Hoyt](https://librivox.org/the-small-bachelor-by-p-g-wodehouse/))  
+>"Set against a backdrop of Prohibition-era New York, The Small Bachelor is the story of a young man from the West who is trying to be an artist, an older man from the East who wants to be a Westerner, his daughter who does not want to marry an English lord, her stepmother who wants her to, a policeman who wants to become a poet, a writer of pamphlets who says he "can make a poet out of two sticks and a piece of orange peel" if they follow his instructions carefully, and a young woman from the West who has become a fortune-teller. There are also several other characters with other motives, and a number of coincidences which bring them all together in various constellations of absurdity which depict the human condition at its finest." ([Summary by Zach Hoyt](https://librivox.org/the-small-bachelor-by-p-g-wodehouse/))  
 Wikipedia Summary: https://en.wikipedia.org/wiki/The_Small_Bachelor  
 
 </details>
@@ -5905,7 +5905,7 @@ Gustav Schaefer, teenage German tanker *promoted* to "gunner" in the field.
 
 Authors Page on this book: [www.adammakos.com/spearhead-book](https://www.adammakos.com/spearhead-book.html)  
 OverDrive Summary: [overdrive.com/media/4028754/spearhead](https://www.overdrive.com/media/4028754/spearhead)  
->When Clarence Smoyer is assigned to the gunner’s seat of his Sherman tank, he discovers a hidden talent: He’s a natural-born shooter. At first, Clarence and his fellow crews in the legendary 3rd Armored Division—“Spearhead”—thought their tanks were invincible. Then they met the murderous German Panther and a pattern soon emerged: The lead tank always gets hit.  After Clarence sees his friends cut down at the West Wall and in the Battle of the Bulge, he and his crew are given a weapon with the power to avenge their fellow comrades—the Pershing, a state-of-the-art “super tank.” But with it comes a harrowing new responsibility: Now they will spearhead every attack.  That’s how Clarence finds himself leading the U.S. Army into its largest urban battle of the European war, the fight for Cologne, the “Fortress City” of Germany. Clarence will engage the fearsome Panther in a duel immortalized by an army cameraman. And he will square off with Gustav Schaefer, a teenager behind the trigger in a Panzer IV tank, whose crew has been sent on a suicide mission to stop the Americans.  What happens next will haunt Clarence to the modern day, drawing him back to Cologne to do the unthinkable: to face his enemy, one last time.  
+>When Clarence Smoyer is assigned to the gunner’s seat of his Sherman tank, he discovers a hidden talent: He’s a natural-born shooter. At first, Clarence and his fellow crews in the legendary 3rd Armored Division—"Spearhead"—thought their tanks were invincible. Then they met the murderous German Panther and a pattern soon emerged: The lead tank always gets hit.  After Clarence sees his friends cut down at the West Wall and in the Battle of the Bulge, he and his crew are given a weapon with the power to avenge their fellow comrades—the Pershing, a state-of-the-art "super tank." But with it comes a harrowing new responsibility: Now they will spearhead every attack.  That’s how Clarence finds himself leading the U.S. Army into its largest urban battle of the European war, the fight for Cologne, the "Fortress City" of Germany. Clarence will engage the fearsome Panther in a duel immortalized by an army cameraman. And he will square off with Gustav Schaefer, a teenager behind the trigger in a Panzer IV tank, whose crew has been sent on a suicide mission to stop the Americans.  What happens next will haunt Clarence to the modern day, drawing him back to Cologne to do the unthinkable: to face his enemy, one last time.  
 
 
 </details>
@@ -6015,7 +6015,7 @@ Text: https://www.gutenberg.org/etext/24870
 By [Edmond Hamilton](https://en.wikipedia.org/wiki/Edmond_Hamilton)  (1904 - 1977)  
 
 Librivox Summary:  
->Edmond Hamilton (1904 – 1977) had a career that began as a regular and frequent contributor to Weird Tales magazine. The first hardcover publication of Science Fiction stories was a Hamilton compilation, and he and E.E. “Doc” Smith are credited with the creation of the Space Opera type of story. He worked for DC Comics authoring many stories for their Superman and Batman characters. Hamilton was also married to fellow author Leigh Brackett. - Published in the May, 1962 issue of Amazing Stories “The Stars, My Brothers” gives us a re-animated astronaut plucked from a century in the past and presented with an alien world where the line between humans and animals is blurred. - ([Summary by Gregg Margarite](https://librivox.org/the-stars-my-brothers-by-edmond-hamilton/))  
+>Edmond Hamilton (1904 – 1977) had a career that began as a regular and frequent contributor to Weird Tales magazine. The first hardcover publication of Science Fiction stories was a Hamilton compilation, and he and E.E. "Doc" Smith are credited with the creation of the Space Opera type of story. He worked for DC Comics authoring many stories for their Superman and Batman characters. Hamilton was also married to fellow author Leigh Brackett. - Published in the May, 1962 issue of Amazing Stories "The Stars, My Brothers" gives us a re-animated astronaut plucked from a century in the past and presented with an alien world where the line between humans and animals is blurred. - ([Summary by Gregg Margarite](https://librivox.org/the-stars-my-brothers-by-edmond-hamilton/))  
 
 </details>
 
@@ -6083,7 +6083,7 @@ Reader Notes:
 I enjoyed this summary of a "*typical*" Western understanding of how the world was "*discovered*" (up to the mid-1890s).  It aligns with much of what I was taught in high school and college, though it is no longer the narrative I would attach to these discoveries and conquests.  
 Some might be turned off by how the author ignores oppression built around the concepts of race, caste, and class throughout his descriptions of how Europeans claimed lands across the globe.  I believe they are expressions of the author's understanding of the world and that of the readers he targeted at the time.  He makes no attempt to deal with negative outcomes of colonization.  Not only were land and resources stolen in the colonization process but colonization was both a cultural and literal genocide -- ignoring the value of indigenous peoples.  The impacts of colonization continue through today.  This book may be hurtful to some.  
 [Librivox Summary](https://librivox.org/the-story-of-geographical-discovery-how-the-world-became-known-by-joseph-jacobs/):  
->"This book was first published in 1897. It's a short work, but it encompasses a vast subject -- nothing less than determining the detailed geographical plan of our entire world! In the process, Jacobs feeds us dates and names and events and places and maps in a dense stream. It's a bit like drinking from a fire hose, but see it through, and the reader (or listener) will acquire a surprisingly complete overview of world history as well as geography. It's well worth absorbing, even by those not so geographically inclined, if only as a source for winning endless bar bets. Beginning in ancient times, the author identifies three main forces that have contributed to our present understanding: wars of conquest, competition for trade, and (eventually) pure scientific curiosity. The Egyptians, Phoenicians, early Greeks, Babylonians, and many other Mediterranean peoples contributed, often unwillingly, the streams of knowledge that Ptolemy of Alexandria summed up in the great Ptolemaei Orbis (ca.150 AD), the first “real” map of the whole known world. The evolution of world maps to incorporate (and sometime conceal) new discoveries is a key theme of this fascinating work." ([Summary by Steven Seitel](https://librivox.org/the-story-of-geographical-discovery-how-the-world-became-known-by-joseph-jacobs/))  
+>"This book was first published in 1897. It's a short work, but it encompasses a vast subject -- nothing less than determining the detailed geographical plan of our entire world! In the process, Jacobs feeds us dates and names and events and places and maps in a dense stream. It's a bit like drinking from a fire hose, but see it through, and the reader (or listener) will acquire a surprisingly complete overview of world history as well as geography. It's well worth absorbing, even by those not so geographically inclined, if only as a source for winning endless bar bets. Beginning in ancient times, the author identifies three main forces that have contributed to our present understanding: wars of conquest, competition for trade, and (eventually) pure scientific curiosity. The Egyptians, Phoenicians, early Greeks, Babylonians, and many other Mediterranean peoples contributed, often unwillingly, the streams of knowledge that Ptolemy of Alexandria summed up in the great Ptolemaei Orbis (ca.150 AD), the first "real" map of the whole known world. The evolution of world maps to incorporate (and sometime conceal) new discoveries is a key theme of this fascinating work." ([Summary by Steven Seitel](https://librivox.org/the-story-of-geographical-discovery-how-the-world-became-known-by-joseph-jacobs/))  
 
 </details>
 
@@ -6170,7 +6170,7 @@ By [George Saunders](https://en.wikipedia.org/wiki/George_Saunders)  (1985 – )
 Reading Notes: This is a virtually free graduate-level seminar in writing and reading by an individual who must be an outstanding teacher (*to learn why, I recommend listening to the audio book performed by Prof. Saunders* -- a supremely positive experience). Using examples of short stories by [Anton Chekhov](https://en.wikipedia.org/wiki/Anton_Chekhov), [Ivan Turgenev](https://en.wikipedia.org/wiki/Ivan_Turgenev), [Leo Tolstoy](https://en.wikipedia.org/wiki/Leo_Tolstoy), and [Nikolai Gogol](https://en.wikipedia.org/wiki/Nikolai_Gogol) Saunders guides us through an exploration of active reading and *professional* writing. Prof. Saunders deserves reader's attention -- this is not a book for *background* listening while concentrating on something else (*garden, traffic, exercise, etc.*). If you are interested in writing, or in becoming a better reader (*maybe even a better person*) this is for you.  
 
 [Overdrive Summary](https://www.overdrive.com/media/5545891/a-swim-in-a-pond-in-the-rain):  
->For the last twenty years, George Saunders has been teaching a class on the Russian short story to his MFA students at Syracuse University. In A Swim in a Pond in the Rain, he shares a version of that class with us, offering some of what he and his students have discovered together over the years. Paired with iconic short stories by Chekhov, Turgenev, Tolstoy, and Gogol, the seven essays in this book are intended for anyone interested in how fiction works and why it’s more relevant than ever in these turbulent times. In his introduction, Saunders writes, “We’re going to enter seven fastidiously constructed scale models of the world, made for a specific purpose that our time maybe doesn’t fully endorse but that these writers accepted implicitly as the aim of art -- namely, to ask the big questions, questions like, How are we supposed to be living down here? What were we put here to accomplish? What should we value? What is truth, anyway, and how might we recognize it?” He approaches the stories technically yet accessibly, and through them explains how narrative functions; why we stay immersed in a story and why we resist it; and the bedrock virtues a writer must foster. The process of writing, Saunders reminds us, is a technical craft, but also a way of training oneself to see the world with new openness and curiosity. A Swim in a Pond in the Rain is a deep exploration not just of how great writing works but of how the mind itself works while reading, and of how the reading and writing of stories make genuine connection possible.  
+>For the last twenty years, George Saunders has been teaching a class on the Russian short story to his MFA students at Syracuse University. In A Swim in a Pond in the Rain, he shares a version of that class with us, offering some of what he and his students have discovered together over the years. Paired with iconic short stories by Chekhov, Turgenev, Tolstoy, and Gogol, the seven essays in this book are intended for anyone interested in how fiction works and why it’s more relevant than ever in these turbulent times. In his introduction, Saunders writes, "We’re going to enter seven fastidiously constructed scale models of the world, made for a specific purpose that our time maybe doesn’t fully endorse but that these writers accepted implicitly as the aim of art -- namely, to ask the big questions, questions like, How are we supposed to be living down here? What were we put here to accomplish? What should we value? What is truth, anyway, and how might we recognize it?" He approaches the stories technically yet accessibly, and through them explains how narrative functions; why we stay immersed in a story and why we resist it; and the bedrock virtues a writer must foster. The process of writing, Saunders reminds us, is a technical craft, but also a way of training oneself to see the world with new openness and curiosity. A Swim in a Pond in the Rain is a deep exploration not just of how great writing works but of how the mind itself works while reading, and of how the reading and writing of stories make genuine connection possible.  
 
 Review by [Parul Sehgal](https://en.wikipedia.org/wiki/Parul_Sehgal): [https://www.nytimes.com/...review-swim-pond-rain-george-saunders](https://www.nytimes.com/2021/01/12/books/review-swim-pond-rain-george-saunders.html?unlocked_article_code=1.mE4.aUIY.4LtgD9qGZ-Kd&smid=url-share)  
 Review by [Lisa Zeidner](https://lisazeidner.com/bio): [https://wapo.st/3ZYx2oi](https://wapo.st/3ZYx2oi)  
@@ -6720,7 +6720,7 @@ Reading Notes: [Dwight Garner](https://en.wikipedia.org/wiki/Dwight_Garner)'s [d
 Set in 2119 after climate change and nuclear war have remade some nations, *undone* others and killed billions. The story is largely told through a 22nd-century English humanities professor, Tom Metcalfe, who is searching for a poem titled "A Corona for Vivien," and then later in the book by Vivien Blundy herself.  
 See: "[Sonnet Sequences](https://blog.prepscholar.com/types-of-sonnets)" for a description of the Corona construction.  
 Metcalfe and his colleague *and later wife* Rose Church risk a dangerous journey in search of the poem.  
-  * “The Derangement:" A time when everyone knew about climate change but failed to act.  
+  * "The Derangement:" A time when everyone knew about climate change but failed to act.  
   * "The Inundation:" A Russian nuclear weapon goes off course and explodes in the middle of the Atlantic. A resulting tsunami initiates a series of catastrophies -- the sea already high from climate change -- that leave only the mountain peaks of the U.K. and much of Europe above sealevel.  
 This book appears to be about a lot. Global catastrophe, the humanities, academia, relationships between couples (*and beyond*), narcissim, suffering, *social blindness*, doing history, ignorance (*willful, learned or other*), what the self-absorbed are capable of, and much more.  
 
@@ -6742,7 +6742,7 @@ By [Henry Duff Traill](https://en.wikipedia.org/wiki/Henry_Duff_Traill) (1842 - 
 Reader's Notes: This seems like a well-researched (*for 1888*) biography of William III (AKA William of Orange, 1650-1702) and (*with excellent reading*) it was an enjoyable experience.  
 
 Librivox Summary:  
->William Henry, Prince of Orange and Nassau, Dutch William to the English, was born in a state threatened by the military ambitions of Louis XIV. “Reared from his very cradle amid the animosities of contending factions,” Traill writes, “the young Prince learned early those four lessons of statecraft, -- to conceal his designs, to watch his opportunities, to choose his instruments, and to bide his time.” The Dutch Republic, distrustful of monarchs, reluctantly chose him as stadtholder to lead their armies, and then, after the overthrow of James II in 1688, he became with his consort, Mary, England’s king. ([Summary by Pamela Nagami, M.D.](https://librivox.org/william-the-third-by-henry-duff-traill/))  
+>William Henry, Prince of Orange and Nassau, Dutch William to the English, was born in a state threatened by the military ambitions of Louis XIV. "Reared from his very cradle amid the animosities of contending factions," Traill writes, "the young Prince learned early those four lessons of statecraft, -- to conceal his designs, to watch his opportunities, to choose his instruments, and to bide his time." The Dutch Republic, distrustful of monarchs, reluctantly chose him as stadtholder to lead their armies, and then, after the overthrow of James II in 1688, he became with his consort, Mary, England’s king. ([Summary by Pamela Nagami, M.D.](https://librivox.org/william-the-third-by-henry-duff-traill/))  
 Wikipedia history of William the III: https://en.wikipedia.org/wiki/William_III_of_England  
 
 </details>
@@ -6893,10 +6893,10 @@ Reading Notes:
 
 </details>
 
-
+Coordinates: -34.8909, -56.0612
 
 <details>
-<summary><a name="last_and_first_men_by_olaf_stapledon"></a>Last and first men -- SF Masterworks,11.  By Olaf Stapledon. </summary>
+<summary><a name="last_and_first_men_by_olaf_stapledon"></a>Last and first men -- SF Masterworks,11.  By Olaf Stapledon. 1930 </summary>
 
 ### Last and First Men.  (15:21)  
 Audio: https://librivox.org/last-and-first-men-by-olaf-stapledon/  
@@ -6904,7 +6904,98 @@ eBook: https://www.overdrive.com/media/1850679/last-and-first-men
 eBook and text: https://www.gutenberg.org/ebooks/79003  
 By [Olaf Stapledon, AKA William Olaf Stapledon](https://en.wikipedia.org/wiki/Olaf_Stapledon)  (1886 – 1950)  
 
-Reading Notes: *Thank you Noah Diegel for recommending this book*.  From Librovox: "A future history of humanity for two billion years until the Sun becomes too hot. Told by one of the Last Men through the mind of one of the First Men, who thinks he is writing fiction. - Summary by Mokurai" 
+Reading Notes: *Thank you Noah Diegel for recommending this book*. This is "[a *future history* of 18 successive species of humanity](https://en.wikipedia.org/wiki/Olaf_Stapledon#Works)" "[of which contemporary humans are the first](https://en.wikipedia.org/wiki/Last_and_First_Men#)."  Its scope is enormous, starting in the late 1920s through the following two billion years.  The author, from the perspective of a man born in 1886 and writing in the late 1920s, describes atomic energy, genetic engineering, engineering at the atomic level, space flight, engineered biological weapons, terraforming, evolution resulting in the differentiation of the two ancient sexes into many sub-sexes with distinctive temperaments, [borg](https://en.wikipedia.org/wiki/Borg)-like telepathic communication and much, much more.   
+
+Rough running notes written on my phone while listening to and then reading this book:  
+<details>
+Europe erupts into violence (*again*). France attacks England....  
+All countries began aligning with either China or the USA.  
+China dominated by the party and the President.  
+World economic directorate.  
+Man had an obsession with flight and dancing  
+Lynching *blacks* and cutting Jews (*the only financiers left*) became a routine expression of *white's* frustration with their lives.  
+*Subnormal* humans were sterilized  
+Humans organized phallic cults and intellectual (*Greek Socratics*) cults  
+Humans began to realize that they were running out of energy (*which they viewed simply as coal and oil*),  
+In response, they engaged in biological war…  
+4000 years of the 1st 
+117,000 years (*10% of agriculturalists remained alive, women were for sex and reproduction*) iron was inaccessible and man was reduced to an early stone age state (using the most crudely chipped rocks and "*on almost every one they engraved the same pathetic symbol, the Swastika or cross*")  
+15,000 years  
+10,000,000 years == the first dark ages  
+Races evolved as did diversity  
+Peruvian "stock" revived and spread. "The Incas were, at last a triumph over their conqueror."  
+
+Second men  
+They had lost use of metals, but were in search of them.  
+Smaller than first men.  
+Some Second Men were enslaved by *simians* with poisoned arrows in Africa.  
+Ultimately the *Simian* race killed most of the invading second men by infecting them with a microbe.  
+Wait another thousand years...  
+Glacial epoch...  
+Epidemic of diseases...  
+Spontaneous change in second man. Their brains became oversized for their skulls.  
+
+Vaporous Martians briefly visit earth.  
+Martian visitors had exterminated all other races of beings on Mars.  
+After a difficult first day, they returned to Mars.  
+A second wave returned better prepared and began to gather/consume earth’s alpine lakes as well as all nearby fauna.  They also found some diamonds that they coveted.  
+The Martians consumed vast areas of the earth’s green vegetation and killed millions of humans.  
+Man figured out how to attack the Martians with electric instruments that created artificial lightning, and drove them off the earth.  
+Some of the Martian sub-units infected humans, withering an enormous fraction of the adult human population.  
+That cycle repeated every roughly 400 years for 50,000 years.  
+After Martians established a lasting colony on earth, it evolved for 300,000 years.  
+Humans rebuilt and evolved into a healthy humanity.  
+Martians and humans began to share with each other.  
+Humans again waged biological war against the Martians, but the weapon also attacked humans.  
+…all except a small subset living in the tropics.  
+
+30,000,000 passed, while the remaining humans remained stagnant.  
+
+After 40,000,000 years the Third men appear. six fingered, big eared, fine mental capacity, and short lived (often committed suicide as their powers waned).  
+
+The 3rd men — super brain:  
+Brain 40 feet across, mature hands, a very limited body and mechanical assistance for many bodily functions.  
+
+The 4th Men:  
+Built upon a base of the  
+Totally subordinated to the great brains.  
+
+The 5th Men:  
+Invented a new species of human with wildly-engineered body and brain.  
+Tried to dampen the extremes of their urges.  They were supposed to mature through their first 200 years and then extend adulthood over 2000 years.  
+The Fifth Men had brown skin, a sensitive sixth finger and were twice the height of *normal* Fourth Men humans.  
+They were fashioned for high sensitivity and enormous strength.  
+They had telepathic communication with all other 5th men.  
+The experiment turned against the 3rd and 4th men -- killing all of them.  
+The 5th Men evolved themselves to each live for 50,000 years. 
+
+After millions of years they noticed that the moon’s orbit was decaying and would destroy earth within 10 million years.  They developed space flight and tried to colonize Venus.  They used electrolysis to extract oxygen from the ocean to help make the atmosphere support human life.  Once the atmosphere was enhanced enough, specially bred earth plants were transplanted. The ocean-living "Venerians" didn’t welcome the 5th Men.  The humans decided to destroy all the native "Venerians," and did so.  
+Even with their best efforts, only a small number of individuals could be supported on the very limited land.  
+
+Millions of years of evolution created a "primitive" race — the sixth men — appeared, along with a seal-like "*subhuman*" species.  
+The 6th Men killed off the aquatic "subhumans*.  
+250 million years of human and cultural evolution continued.  
+The sixth men were interested in flight and created a flying version of the race.  
+
+The seventh men:  
+They had a pair of flying membranes.  
+They had a smaller brain and a roughly 50 year lifespan.  
+The race endured for 100,000,000 years.  
+Over that time, a flightless land-bound subspecies appeared and re-developed technology.  
+
+The terrestrial eighth men.  
+They detected activity implying that the sun would transform into a white dwarf.  
+Then they detected another astronomical body that was headed for the sun.  
+Their collision would wipe out the inner planets.  
+They decided that the only next option was to populate Neptune. They would use atomic energy to heat an area for living.  
+This migration was approximately 1,000,000,000 years after the writing of this story (1920s).  
+
+"differentiation of the two ancient sexes into many sub-sexes."
+
+</details>
+
+
+[Librovox Summary](https://librivox.org/last-and-first-men-by-olaf-stapledon/): "A future history of humanity for two billion years until the Sun becomes too hot. Told by one of the Last Men through the mind of one of the First Men, who thinks he is writing fiction." - Summary by Mokurai" 
 
 Wikipedia Summary: https://en.wikipedia.org/wiki/Last_and_First_Men  
 [OverDrive Summary](https://www.overdrive.com/media/1850679/last-and-first-men):  
@@ -6928,7 +7019,7 @@ Reading Notes: In this high [action](https://en.wikipedia.org/wiki/Action_fictio
 
 Wikipedia Summary: [wikipedia.org/wiki/The_Dire_Earth_Cycle](https://en.wikipedia.org/wiki/The_Dire_Earth_Cycle#The_Darwin_Elevator)  
 [Overdrive Summary](https://www.overdrive.com/media/1139045/the-darwin-elevator):  
->In the mid-23rd century, Darwin, Australia, stands as the last human city on Earth. The world has succumbed to an alien plague, with most of the population transformed into mindless, savage creatures. The planet’s refugees flock to Darwin, where a space elevator—created by the architects of this apocalypse, the Builders—emits a plague-suppressing aura. Skyler Luiken has a rare immunity to the plague. Backed by an international crew of fellow “immunes,” he leads missions into the dangerous wasteland beyond the aura’s edge to find the resources Darwin needs to stave off collapse. But when the Elevator starts to malfunction, Skyler is tapped—along with the brilliant scientist, Dr. Tania Sharma—to solve the mystery of the failing alien technology and save the ragged remnants of humanity.  
+>In the mid-23rd century, Darwin, Australia, stands as the last human city on Earth. The world has succumbed to an alien plague, with most of the population transformed into mindless, savage creatures. The planet’s refugees flock to Darwin, where a space elevator—created by the architects of this apocalypse, the Builders—emits a plague-suppressing aura. Skyler Luiken has a rare immunity to the plague. Backed by an international crew of fellow "immunes," he leads missions into the dangerous wasteland beyond the aura’s edge to find the resources Darwin needs to stave off collapse. But when the Elevator starts to malfunction, Skyler is tapped—along with the brilliant scientist, Dr. Tania Sharma—to solve the mystery of the failing alien technology and save the ragged remnants of humanity.  
 
 </details>
 
@@ -7093,7 +7184,7 @@ By [Peter Heller](https://dartmouthalumnimagazine.com/articles/peter-heller-82) 
 Reading Notes:   
 
 OverDrive Summary:  
->“Hig flies a 1956 Cessna (his dog as copilot) around what was once Colorado, chasing all the same things we chase in these pre-annihilation days: love, friendship, the solace of the natural world, and the chance to perform some small kindness. The Dog Stars is a wholly compelling and deeply engaging debut.” -- Pam Houston, author of Contents May Have Shifted.  A riveting, powerful novel about a pilot living in a world filled with loss -- and what he is willing to risk to rediscover, against all odds, connection, love, and grace.  Hig survived the flu that killed everyone he knows. His wife is gone, his friends are dead, he lives in the hangar of a small abandoned airport with his dog, his only neighbor a gun-toting misanthrope. In his 1956 Cessna, Hig flies the perimeter of the airfield or sneaks off to the mountains to fish and to pretend that things are the way they used to be. But when a random transmission somehow beams through his radio, the voice ignites a hope deep inside him that a better life -- something like his old life -- exists beyond the airport. Risking everything, he flies past his point of no return -- not enough fuel to get him home -- following the trail of the static-broken voice on the radio. But what he encounters and what he must face -- in the people he meets, and in himself -- is both better and worse than anything he could have hoped for.  Narrated by a man who is part warrior and part dreamer, a hunter with a great shot and a heart that refuses to harden, The Dog Stars is both savagely funny and achingly sad, a breathtaking story about what it means to be human.  
+>"Hig flies a 1956 Cessna (his dog as copilot) around what was once Colorado, chasing all the same things we chase in these pre-annihilation days: love, friendship, the solace of the natural world, and the chance to perform some small kindness. The Dog Stars is a wholly compelling and deeply engaging debut." -- Pam Houston, author of Contents May Have Shifted.  A riveting, powerful novel about a pilot living in a world filled with loss -- and what he is willing to risk to rediscover, against all odds, connection, love, and grace.  Hig survived the flu that killed everyone he knows. His wife is gone, his friends are dead, he lives in the hangar of a small abandoned airport with his dog, his only neighbor a gun-toting misanthrope. In his 1956 Cessna, Hig flies the perimeter of the airfield or sneaks off to the mountains to fish and to pretend that things are the way they used to be. But when a random transmission somehow beams through his radio, the voice ignites a hope deep inside him that a better life -- something like his old life -- exists beyond the airport. Risking everything, he flies past his point of no return -- not enough fuel to get him home -- following the trail of the static-broken voice on the radio. But what he encounters and what he must face -- in the people he meets, and in himself -- is both better and worse than anything he could have hoped for.  Narrated by a man who is part warrior and part dreamer, a hunter with a great shot and a heart that refuses to harden, The Dog Stars is both savagely funny and achingly sad, a breathtaking story about what it means to be human.  
 
 
 </details>
@@ -7261,7 +7352,7 @@ Reading Notes:
 
 
 [OverDrive Summary](https://www.overdrive.com/media/11510002/hole-in-the-sky):  
->On the Great Plains of Oklahoma, in the heart of the Cherokee Nation, a strange atmospheric disturbance is noticed by Jim Hardgray, a down-on-his-luck single father trying to reconnect with his teenage daughter, Tawny. At NASA’s headquarters in Houston, Texas, astrophysicist Dr. Mikayla Johnson observes an interaction with the Voyager 1 spacecraft on the far side of the solar system, and she concludes that something enormous and unidentified is heading directly for Earth. And in an undisclosed bunker somewhere in the United States, an American threat forecaster known only as the Man Downstairs intercepts a cryptic communication and sends a message directly to the president and highest-ranking military brass: “First contact imminent.”
+>On the Great Plains of Oklahoma, in the heart of the Cherokee Nation, a strange atmospheric disturbance is noticed by Jim Hardgray, a down-on-his-luck single father trying to reconnect with his teenage daughter, Tawny. At NASA’s headquarters in Houston, Texas, astrophysicist Dr. Mikayla Johnson observes an interaction with the Voyager 1 spacecraft on the far side of the solar system, and she concludes that something enormous and unidentified is heading directly for Earth. And in an undisclosed bunker somewhere in the United States, an American threat forecaster known only as the Man Downstairs intercepts a cryptic communication and sends a message directly to the president and highest-ranking military brass: "First contact imminent."
 Daniel H. Wilson’s Hole in the Sky is a riveting thriller in the most creative tradition of extraterrestrial fiction. Drawing on Wilson’s unique background as both a threat forecaster for the United States Air Force and a Cherokee Nation citizen, this propulsive novel asks probing questions about nonhuman intelligence, the Western mindset, and humans’ understanding of reality.  
 
 Interview with the author, [Daniel H. Wilson](https://en.wikipedia.org/wiki/Daniel_H._Wilson) by [Jeff Spry](): [https://www.space.com/...daniel-wilsons-next-book](https://www.space.com/entertainment/nyt-bestselling-author-daniel-wilsons-next-book-is-hole-in-the-sky-an-alien-first-contact-story-on-a-cherokee-reservation-and-its-already-been-picked-up-by-netflix-interview)  
@@ -8468,24 +8559,24 @@ By **[Toluse Olorunnipa](http://toluse.com/),  [Dion Graham](https://www.audible
 
 From: "As this millennium began, books reflected tragedies and anxieties." Guest column by Francine Prose, Washington Post, August 24, 2024  https://www.washingtonpost.com/books/2024/08/24/national-book-awards-2000s/  
 
-* Jim Dwyer and Kevin Flynn’s “102 Minutes: The Untold Story of the Fight to Survive Inside the Twin Towers”  
-* Lawrence Wright’s “The Looming Tower: Al-Qaeda and the Road to 9/11”  --  it reckons with the event that unofficially began that decade and so utterly influenced everything that has subsequently occurred.  
+* Jim Dwyer and Kevin Flynn’s "102 Minutes: The Untold Story of the Fight to Survive Inside the Twin Towers"  
+* Lawrence Wright’s "The Looming Tower: Al-Qaeda and the Road to 9/11"  --  it reckons with the event that unofficially began that decade and so utterly influenced everything that has subsequently occurred.  
 * Colum McCann, author of "Let the Great World Spin," in 2009.  
-* Colum McCann’s “Let the Great World Spin” ...a central thread: the daredevil crossing between the twin towers performed by tightrope walker Philippe Petit in 1974.  
-* Jennifer Egan’s “Look at Me,” published Sept. 18, 2000 ...has an eerily prescient section about a terrorist sleeper cell in New Jersey.  
-* Annette Gordon-Reed’s “The Hemingses of Monticello: An American Family.”  
-* Tim Weiner’s “Legacy of Ashes: The History of the CIA.”
-* “The Vixen.” by Francine Prose  
-* Joan Didion’s “The Year of Magical Thinking.”  
-* Jonathan Franzen’s “The Corrections.”  
-* Mary Gaitskill’s “Veronica.”  
-* Scott Spencer’s “A Ship Made of Paper.”  
-* “Tree of Smoke,” by Denis Johnson  
-* Joshua Ferris’s “Then We Came to the End.”  
-* Mischa Berlinski’s “Fieldwork.”  
-* Lydia Davis’s “Varieties of Disturbance.”  
-* Suketu Mehta's “Maximum City: Bombay Lost and Found.”  
-* Philip Roth’s “The Plot Against America”  
+* Colum McCann’s "Let the Great World Spin" ...a central thread: the daredevil crossing between the twin towers performed by tightrope walker Philippe Petit in 1974.  
+* Jennifer Egan’s "Look at Me," published Sept. 18, 2000 ...has an eerily prescient section about a terrorist sleeper cell in New Jersey.  
+* Annette Gordon-Reed’s "The Hemingses of Monticello: An American Family."  
+* Tim Weiner’s "Legacy of Ashes: The History of the CIA."
+* "The Vixen." by Francine Prose  
+* Joan Didion’s "The Year of Magical Thinking."  
+* Jonathan Franzen’s "The Corrections."  
+* Mary Gaitskill’s "Veronica."  
+* Scott Spencer’s "A Ship Made of Paper."  
+* "Tree of Smoke," by Denis Johnson  
+* Joshua Ferris’s "Then We Came to the End."  
+* Mischa Berlinski’s "Fieldwork."  
+* Lydia Davis’s "Varieties of Disturbance."  
+* Suketu Mehta's "Maximum City: Bombay Lost and Found."  
+* Philip Roth’s "The Plot Against America"  
 
 </details>
 
