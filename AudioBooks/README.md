@@ -6879,7 +6879,7 @@ The_Immortals_Chapter_One_
 
 
 <details>
-<summary><a name=""></a>The Immortals. By David Duncan.  </summary>
+<summary><a name=""></a>The Immortals. By David Duncan. 1960 </summary>
 
 ### The Immortals. (1:10)  
 (*as published in Galaxy Magazine October 1960*)  
@@ -6888,12 +6888,14 @@ eBook: [ia801605.us.archive.org/...file=Immortals%2C The - David Duncan%2C 2016 
 online Access: https://archive.org/details/Galaxy_v19n01_1960-10/page/193/mode/1up  
 By [David Duncan](https://en.wikipedia.org/wiki/David_Duncan_(writer))  (1913 – 1999)  
 
-Reading Notes:   
+Reading Notes: Published in October 1960, this story follows a a pair of early 21st century scientists who learn about the impacts of their creations, and in doing so, may withold them from humankind. It incorporates some interesting technology and assumptions that, as I was reading in late Fall of 2026, I found especially thought-provoking in the context of the AI developments of that time.  
+* Scientist Dr. Clarence Peccary discovered an organic compound that controlled the insects' aging process and that if it were administered artificially, it could keep insects in any stage of development almost indefinitely.  Dr. Peccary's contribution was the synthesys of "this extract -- which affected only insects -- with protein elements that could be assimilated by mammals and humans." He called it Y Hormone, the Y for *Youth*.  
+* Scientist Roger Staghorn invented a massive digital computer he called "Humanac" in order to help develop a "*true science of history*."  It contained unparalled amounts of memory, the laws of the physical universe, as well as "*the complete known history of the earth and the human race*."  It was used to predict the future consequences of any hypothetical event.  In practice, the Humanac "produced visually (and auditorily) the events of the time and place for which the controls were set."  But it could not explain the predictions produced on its color screen and clear audio.  It was limited to showing the highest probability events at specified times given specific inputs. It left it up to the humans involved in any experiment to figure out why things happened the way that Humanac predicted.  
 
+When they added the *Y Hormone* to Humanac's memory and then reviewed the status of Dr. Peccary's home town, they do not find what Dr. Peccary hoped for.  
 
 </details>
 
-Coordinates: -34.8909, -56.0612
 
 <details>
 <summary><a name="last_and_first_men_by_olaf_stapledon"></a>Last and first men -- SF Masterworks,11.  By Olaf Stapledon. 1930 </summary>
@@ -6908,6 +6910,7 @@ Reading Notes: *Thank you Noah Diegel for recommending this book*. This is "[a *
 
 Rough running notes written on my phone while listening to and then reading this book:  
 <details>
+
 Europe erupts into violence (*again*). France attacks England....  
 All countries began aligning with either China or the USA.  
 China dominated by the party and the President.  
