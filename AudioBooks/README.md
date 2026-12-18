@@ -6892,7 +6892,7 @@ Reading Notes: Published in October 1960, this story follows a a pair of early 2
 * Scientist Dr. Clarence Peccary discovered an organic compound that controlled the insects' aging process and that if it were administered artificially, it could keep insects in any stage of development almost indefinitely.  Dr. Peccary's contribution was the synthesys of "this extract -- which affected only insects -- with protein elements that could be assimilated by mammals and humans." He called it Y Hormone, the Y for *Youth*.  
 * Scientist Roger Staghorn invented a massive digital computer he called "Humanac" in order to help develop a "*true science of history*."  It contained unparalled amounts of memory, the laws of the physical universe, as well as "*the complete known history of the earth and the human race*."  It was used to predict the future consequences of any hypothetical event.  In practice, the Humanac "produced visually (and auditorily) the events of the time and place for which the controls were set."  But it could not explain the predictions produced on its color screen and clear audio.  It was limited to showing the highest probability events at specified times given specific inputs. It left it up to the humans involved in any experiment to figure out why things happened the way that Humanac predicted.  
 
-When they added the *Y Hormone* to Humanac's memory and then reviewed the status of Dr. Peccary's home town, they do not find what Dr. Peccary hoped for.  
+When they added the *Y Hormone* to Humanac's memory and then reviewed the status of Dr. Peccary's home town 100 years in the future, they do not find what Dr. Peccary hoped for.  
 
 </details>
 
@@ -6914,11 +6914,12 @@ Rough running notes written on my phone while listening to and then reading this
 Europe erupts into violence (*again*). France attacks England....  
 All countries began aligning with either China or the USA.  
 China dominated by the party and the President.  
-World economic directorate.  
-Man had an obsession with flight and dancing  
-Lynching *blacks* and cutting Jews (*the only financiers left*) became a routine expression of *white's* frustration with their lives.  
-*Subnormal* humans were sterilized  
-Humans organized phallic cults and intellectual (*Greek Socratics*) cults  
+World economic directorate replaces national governments as the primary governing body.  
+Humankind developed an obsession with flight and dancing -- sometimes concurrently. 
+African Americans were forbidden many of the rights of citizenship.  
+White Americans developed a holiday for "Sacred Lynching" of selected African Americans. They also viewed Jews (*the only financiers left*) with "universal hate and even physical repulsion" -- both were expression of *white's* frustration with their lives.  
+*Subnormal* humans were sterilized.  
+Humans organized phallic cults and intellectual (*Greek Socratics*) cults.  
 Humans began to realize that they were running out of energy (*which they viewed simply as coal and oil*),  
 In response, they engaged in biological war…  
 4000 years of the 1st 
