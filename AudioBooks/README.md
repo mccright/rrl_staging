@@ -3248,7 +3248,25 @@ Reading Notes: This book outlines the lives of [John Charles Frémont](https://e
 </details>
 
 
-<details><summary>Imperium in Imperio: A Study of the Negro Race Problem. By Sutton Griggs, 1899</summary>
+<details><summary><a name="the_immortals_by_david_duncan"></a>The Immortals. By David Duncan. 1960 </summary>
+
+### The Immortals. (1:10)  
+(*as published in Galaxy Magazine October 1960*)  
+Audio: https://librivox.org/more-scientists-do-science-in-space-ed-reads-sci-fi-vol-xi-by-various/  
+eBook: [ia801605.us.archive.org/...file=Immortals%2C The - David Duncan%2C 2016 (25p).pdf](https://ia801605.us.archive.org/view_archive.php?archive=/33/items/GutenbergENzip/16.zip&file=Immortals%2C%20The%20-%20David%20Duncan%2C%202016%20%2825p%29.pdf)  
+online Access: https://archive.org/details/Galaxy_v19n01_1960-10/page/193/mode/1up  
+By [David Duncan](https://en.wikipedia.org/wiki/David_Duncan_(writer))  (1913 – 1999)  
+
+Reading Notes: Published in October 1960, this story follows a a pair of early 21st century scientists who learn about the impacts of their creations, and in doing so, may withold them from humankind. It incorporates some interesting technology and assumptions that, as I was reading in late Fall of 2026, I found especially thought-provoking in the context of the AI developments of that time.  
+* Scientist Dr. Clarence Peccary discovered an organic compound that controlled the insects' aging process and that if it were administered artificially, it could keep insects in any stage of development almost indefinitely.  Dr. Peccary's contribution was the synthesys of "this extract -- which affected only insects -- with protein elements that could be assimilated by mammals and humans." He called it Y Hormone, the Y for *Youth*.  
+* Scientist Roger Staghorn invented a massive digital computer he called "Humanac" in order to help develop a "*true science of history*."  It contained "unparalled" amounts of memory, the laws of the physical universe, as well as "*the complete known history of the earth and the human race*."  It was used to predict the future consequences of any hypothetical event.  In practice, the Humanac "produced visually (and auditorily) the events of the time and place for which the controls were set."  But it could not explain the predictions produced on its color screen and clear audio.  It was limited to showing the highest probability events at specified times given specific inputs. It left it up to the humans involved in any experiment to figure out why things happened the way that Humanac predicted.  
+
+When they added the *Y Hormone* to Humanac's memory and then reviewed the status of Dr. Peccary's home town 100 years in the future, they do not find what Dr. Peccary hoped for...  
+
+</details>
+
+
+<details><summary><a name="imperium_in_imperio_by_sutton_griggs"></a>Imperium in Imperio: A Study of the Negro Race Problem. By Sutton Griggs, 1899</summary>
 
 ### Imperium in Imperio: A Study of the Negro Race Problem (5:23)  
 https://librivox.org/imperium-in-imperio-by-sutton-griggs/  
@@ -6990,27 +7008,35 @@ Reading Notes:
 
 On the calculation of volume.  
 Brian & James  
-The_Immortals_Chapter_One_
+
+Wieland; Or, The Transformation: An American Tale. By Charles Brockden Brown. 1798 
+Wieland; Or, The Transformation: An American Tale. (7:34)
+https://librivox.org/wieland-or-the-transformation-an-american-tale-by-charles-brockden-brown/
+https://www.gutenberg.org/ebooks/792
+Charles Brockden Brown (1771 - 1810)
+http://en.wikipedia.org/wiki/Charles_Brockden_Brown
+
+
 
 
 <details>
-<summary><a name=""></a>The Immortals. By David Duncan. 1960 </summary>
+<summary><a name="wieland_by_charles_brockden_brown"></a>Wieland; Or, The Transformation: An American Tale. By Charles Brockden Brown. 1798 </summary>
 
-### The Immortals. (1:10)  
-(*as published in Galaxy Magazine October 1960*)  
-Audio: https://librivox.org/more-scientists-do-science-in-space-ed-reads-sci-fi-vol-xi-by-various/  
-eBook: [ia801605.us.archive.org/...file=Immortals%2C The - David Duncan%2C 2016 (25p).pdf](https://ia801605.us.archive.org/view_archive.php?archive=/33/items/GutenbergENzip/16.zip&file=Immortals%2C%20The%20-%20David%20Duncan%2C%202016%20%2825p%29.pdf)  
-online Access: https://archive.org/details/Galaxy_v19n01_1960-10/page/193/mode/1up  
-By [David Duncan](https://en.wikipedia.org/wiki/David_Duncan_(writer))  (1913 – 1999)  
+### Wieland; Or, The Transformation: An American Tale. (7:34)  
+Audio: https://librivox.org/wieland-or-the-transformation-an-american-tale-by-charles-brockden-brown/  
+eBook: https://www.gutenberg.org/ebooks/792  
+By [Charles Brockden Brown](http://en.wikipedia.org/wiki/Charles_Brockden_Brown) (1771 - 1810)  
 
-Reading Notes: Published in October 1960, this story follows a a pair of early 21st century scientists who learn about the impacts of their creations, and in doing so, may withold them from humankind. It incorporates some interesting technology and assumptions that, as I was reading in late Fall of 2026, I found especially thought-provoking in the context of the AI developments of that time.  
-* Scientist Dr. Clarence Peccary discovered an organic compound that controlled the insects' aging process and that if it were administered artificially, it could keep insects in any stage of development almost indefinitely.  Dr. Peccary's contribution was the synthesys of "this extract -- which affected only insects -- with protein elements that could be assimilated by mammals and humans." He called it Y Hormone, the Y for *Youth*.  
-* Scientist Roger Staghorn invented a massive digital computer he called "Humanac" in order to help develop a "*true science of history*."  It contained unparalled amounts of memory, the laws of the physical universe, as well as "*the complete known history of the earth and the human race*."  It was used to predict the future consequences of any hypothetical event.  In practice, the Humanac "produced visually (and auditorily) the events of the time and place for which the controls were set."  But it could not explain the predictions produced on its color screen and clear audio.  It was limited to showing the highest probability events at specified times given specific inputs. It left it up to the humans involved in any experiment to figure out why things happened the way that Humanac predicted.  
+Reading Notes: Set largely in a rural area outside Philadelphia sometime between the [French and Indian War](https://en.wikipedia.org/wiki/French_and_Indian_War) and the [American Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War) (1754–83)  
 
-When they added the *Y Hormone* to Humanac's memory and then reviewed the status of Dr. Peccary's home town 100 years in the future, they do not find what Dr. Peccary hoped for.  
+Wikipedia Summary: [wikipedia.org/wiki/Wieland_(novel)](https://en.wikipedia.org/wiki/Wieland_(novel))  
+[Librivox Summary](https://librivox.org/wieland-or-the-transformation-an-american-tale-by-charles-brockden-brown/):  
+>The lives of a prosperous, intellectual family are disrupted when they meet the mysterious Carwin. Set in the period before the Revolutionary War, this is often described as the first American Gothic novel.  
+[Project Gutenberg Summary](https://www.gutenberg.org/ebooks/792):  
+>Often considered the first American Gothic novel, it follows Clara Wieland and her family as they experience mysterious disembodied voices that lead to devastating consequences. When a strange visitor named Carwin arrives with the ability to throw his voice, the line between supernatural phenomena and human deception blurs fatally. Religious fanaticism collides with rationality as Clara struggles to understand the horrifying events that destroy her once-peaceful family.  
+
 
 </details>
-
 
 
 
@@ -7046,7 +7072,7 @@ Text onLine: https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.
 By [Plato (Πλάτων)](https://en.wikipedia.org/wiki/Plato)  (c. 428 BCE - c. 347 BCE)  
 Translated by [Benjamin Jowett](https://en.wikipedia.org/wiki/Benjamin_Jowett) (1817 - 1893)  
 
-Reading Notes:   
+Reading Notes: I have started this book twice and found the writing so outside my experience, so culturally alien, and, I think, so dependent upon the reader having a mature grasp of Greek history and of writings by and commentaries of Plato's and Socrates' writings that I put it aside.  Maybe it will be a good fit for others.  See the [Wikipedia Summary:](https://en.wikipedia.org/wiki/Symposium_(Plato)) or the [Librivox Summary:](https://librivox.org/the-symposium-by-plato/) for a more proper summary.  
 
 Wikipedia Summary: [wikipedia.org/wiki/Symposium_(Plato)](https://en.wikipedia.org/wiki/Symposium_(Plato))  
 Librivox Summary: [librivox.org/the-symposium-by-plato](https://librivox.org/the-symposium-by-plato/)  
@@ -7056,22 +7082,6 @@ Librivox Summary: [librivox.org/the-symposium-by-plato](https://librivox.org/the
 </details>
 
 
-
-<details>
-<summary><a name="antic_hay_by_aldous_huxley"></a>Antic Hay.  By Aldous Huxley. 1923 </summary>
-
-### Antic Hay.  
-Audio: https://librivox.org/antic-hay-by-aldous-huxley/  
-eBook: https://www.gutenberg.org/ebooks/60483  
-By [Aldous Huxley](https://en.wikipedia.org/wiki/Aldous_Huxley) (1894 - 1963)  
-
-Reading Notes:   
-
-[Project Gutenberg Summary](https://www.gutenberg.org/ebooks/60483):  
->"Antic Hay" by Aldous Huxley is a novel published in 1923. Set in post-World War I London, it offers a biting satire of the aimless cultural elite adrift in turbulent times. The story follows Theodore Gumbril, a teacher who invents pneumatic cushion trousers while searching for love and meaning. To overcome his shyness with women, he adopts a bold disguise called "The Complete Man." Condemned for its cynicism and frank discussion of sex, the novel was banned in Australia and burned in Cairo.  
-
-
-</details>
 
 
 <details>
@@ -7183,7 +7193,7 @@ Interview with the author, Patrick Radden Keefe: [theguardian.com/...london-fall
 <details>
 <summary><a name="the_dog_stars_by_peter_heller"></a>The Dog Stars. By Peter Heller. 2012  </summary>
 
-### The Dog Stars. (  
+### The Dog Stars. ( :  ) 
 Audio: https://www.overdrive.com/media/705922/the-dog-stars  
 eBook: https://www.overdrive.com/media/773400/the-dog-stars  
 By [Peter Heller](https://dartmouthalumnimagazine.com/articles/peter-heller-82) and 0n [Wikipedia](https://en.wikipedia.org/wiki/Peter_Heller_(writer)) (1960 – )  
@@ -7191,7 +7201,7 @@ By [Peter Heller](https://dartmouthalumnimagazine.com/articles/peter-heller-82) 
 Reading Notes:   
 
 OverDrive Summary:  
->"Hig flies a 1956 Cessna (his dog as copilot) around what was once Colorado, chasing all the same things we chase in these pre-annihilation days: love, friendship, the solace of the natural world, and the chance to perform some small kindness. The Dog Stars is a wholly compelling and deeply engaging debut." -- Pam Houston, author of Contents May Have Shifted.  A riveting, powerful novel about a pilot living in a world filled with loss -- and what he is willing to risk to rediscover, against all odds, connection, love, and grace.  Hig survived the flu that killed everyone he knows. His wife is gone, his friends are dead, he lives in the hangar of a small abandoned airport with his dog, his only neighbor a gun-toting misanthrope. In his 1956 Cessna, Hig flies the perimeter of the airfield or sneaks off to the mountains to fish and to pretend that things are the way they used to be. But when a random transmission somehow beams through his radio, the voice ignites a hope deep inside him that a better life -- something like his old life -- exists beyond the airport. Risking everything, he flies past his point of no return -- not enough fuel to get him home -- following the trail of the static-broken voice on the radio. But what he encounters and what he must face -- in the people he meets, and in himself -- is both better and worse than anything he could have hoped for.  Narrated by a man who is part warrior and part dreamer, a hunter with a great shot and a heart that refuses to harden, The Dog Stars is both savagely funny and achingly sad, a breathtaking story about what it means to be human.  
+>"Hig flies a 1956 Cessna (his dog as copilot) around what was once Colorado, chasing all the same things we chase in these pre-annihilation days: love, friendship, the solace of the natural world, and the chance to perform some small kindness. The Dog Stars is a wholly compelling and deeply engaging debut." -- Pam Houston, author of "Contents May Have Shifted."  A riveting, powerful novel about a pilot living in a world filled with loss -- and what he is willing to risk to rediscover, against all odds, connection, love, and grace.  Hig survived the flu that killed everyone he knows. His wife is gone, his friends are dead, he lives in the hangar of a small abandoned airport with his dog, his only neighbor a gun-toting misanthrope. In his 1956 Cessna, Hig flies the perimeter of the airfield or sneaks off to the mountains to fish and to pretend that things are the way they used to be. But when a random transmission somehow beams through his radio, the voice ignites a hope deep inside him that a better life -- something like his old life -- exists beyond the airport. Risking everything, he flies past his point of no return -- not enough fuel to get him home -- following the trail of the static-broken voice on the radio. But what he encounters and what he must face -- in the people he meets, and in himself -- is both better and worse than anything he could have hoped for.  Narrated by a man who is part warrior and part dreamer, a hunter with a great shot and a heart that refuses to harden, The Dog Stars is both savagely funny and achingly sad, a breathtaking story about what it means to be human.  
 
 
 </details>
