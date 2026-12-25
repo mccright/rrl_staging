@@ -436,6 +436,21 @@ The Voiceless Sentinels. By Roger Dee (or Roger D. Aycock).  1956  https://www.g
 
 
 <details>
+<summary><a name=till_death_by_helen_r_hull"></a>"Till death—" by Helen R. Hull. 1917  </summary>
+
+### "Till death—"  
+eBook: https://www.gutenberg.org/ebooks/80003  
+By [Helen R. Hull (Helen Rose)](https://en.wikipedia.org/wiki/Helen_Rose_Hull) (1888 - 1971)  
+
+Reading Notes: [Glacius on Frostclick](https://www.frostclick.com/wp/index.php/2026/11/25/till-death-helen-r-hulls-free-1917-story-of-a-marriage-at-the-breaking-point/) describes this short story better than me:  
+>"...a small, ruthless piece of domestic realism: over a breakfast table and a washtub, a sick woman who dares to keep her job faces a husband who regards her as property, while their daughter Letty hovers in the doorway. In two pages Hull sketches a marriage, a class and an entire argument for why a wage of her own mattered to a woman in 1917."  
+
+
+</details>
+
+
+
+<details>
 <summary><a name="double_take_by_winston_k_marks"></a>Double Take. by Winston K. Marks. 1953  </summary>
 
 ### Double Take.  
