@@ -7009,14 +7009,6 @@ Reading Notes:
 On the calculation of volume.  
 Brian & James  
 
-Wieland; Or, The Transformation: An American Tale. By Charles Brockden Brown. 1798 
-Wieland; Or, The Transformation: An American Tale. (7:34)
-https://librivox.org/wieland-or-the-transformation-an-american-tale-by-charles-brockden-brown/
-https://www.gutenberg.org/ebooks/792
-Charles Brockden Brown (1771 - 1810)
-http://en.wikipedia.org/wiki/Charles_Brockden_Brown
-
-
 
 
 <details>
