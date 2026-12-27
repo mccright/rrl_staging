@@ -6865,15 +6865,14 @@ Review by [Kevin Power](https://en.wikipedia.org/wiki/Kevin_Power): [https://www
 </details>
 
 
-<details>
-<summary><a name="wieland_by_charles_brockden_brown"></a>Wieland; Or, The Transformation: An American Tale. By Charles Brockden Brown. 1798 </summary>
+<details><summary><a name="wieland_by_charles_brockden_brown"></a>Wieland; Or, The Transformation: An American Tale. By Charles Brockden Brown. 1798 </summary>
 
 ### Wieland; Or, The Transformation: An American Tale. (7:34)  
 Audio: https://librivox.org/wieland-or-the-transformation-an-american-tale-by-charles-brockden-brown/  
 eBook: https://www.gutenberg.org/ebooks/792  
 By [Charles Brockden Brown](http://en.wikipedia.org/wiki/Charles_Brockden_Brown) (1771 - 1810)  
 
-Reading Notes: Set largely in a rural area outside Philadelphia sometime between the [French and Indian War](https://en.wikipedia.org/wiki/French_and_Indian_War) and the [American Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War) (1754–83), this story seems tightly bound to its time and its culture -- not necessarily a negative, but the eighteenth century writing was just a little too alien for me and required more energy to read than it returned in joy or interest.  It might work for others and I recommend that you read the [Wikipedia Summary](https://en.wikipedia.org/wiki/Wieland_(novel)).  
+Reading Notes: Set largely in a rural area outside Philadelphia sometime between the [French and Indian War](https://en.wikipedia.org/wiki/French_and_Indian_War) and the [American Revolutionary War](https://en.wikipedia.org/wiki/American_Revolutionary_War) (1754–83), this story seems tightly bound to its time and its culture -- not necessarily a negative, but the eighteenth century writing was just a little too alien for me and required more energy to read than it returned in joy or interest.  It might work for others and I recommend that you read the [Wikipedia Summary](https://en.wikipedia.org/wiki/Wieland_(novel)) before investing hours of your life in this book.  
 
 Here is an example of the kind of writing that I found more soul-sucking than soul renewing:  
 >"Courage is no definite or stedfast principle. Let that man who shall purpose to assign motives to the actions of another, blush at his folly and forbear. Not more presumptuous would it be to attempt the classification of all nature, and the scanning of supreme intelligence. I gazed for a minute at the window, and fixed my eyes, for a second minute, on the ground. I drew forth from my pocket, and opened, a penknife. This, said I, be my safe-guard and avenger. The assailant shall perish, or myself shall fall. I had locked up the house in the morning, but had the key of the kitchen door in my pocket. I, therefore, determined to gain access behind. Thither I hastened, unlocked and entered. All was lonely, darksome, and waste. Familiar as I was with every part of my dwelling, I easily found my way to a closet, drew forth a taper, a flint, tinder, and steel, and, in a moment as it were, gave myself the guidance and protection of light."  
