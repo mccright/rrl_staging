@@ -5566,6 +5566,24 @@ This is book #2 of the ["Remembrance of Earth's Past" trilogy](https://en.wikipe
 </details>
 
 
+<details><summary><a name="deaths_end_by_cixin_liu"></a>Remembrance of Earth's Past trilogy, Book #3: Death's End. By Cixin Liu. 2010/2016 </summary>
+
+### Death's End -- Remembrance of Earth's Past Book #3.  (13:26)  
+Audio: https://www.overdrive.com/media/2938117/deaths-end  
+eBook: https://www.overdrive.com/media/2192624/deaths-end  
+By [Cixin Liu (Liú Cíxīn)](https://en.wikipedia.org/wiki/Liu_Cixin)  (1963 – )  
+
+Reading Notes: If you have not already done so, you might try to read [book #1](#the_three_body_problem_by_cixin_liu) and [book #2](#the_dark_forest_by_cixin_liu) in this [hard science fiction](https://en.wikipedia.org/wiki/Hard_science_fiction) trilogy first.  
+Then it gets both interesting and confusing (*see the [Wikipedia summary](https://en.wikipedia.org/wiki/Death%27s_End) if you want to know more*...).  
+
+Wikipedia Summary: https://en.wikipedia.org/wiki/Death%27s_End  
+
+This is book #3 of the [`Remembrance of Earth's Past` trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past).  
+
+</details>
+
+
+
 <details><summary><a name="remote_control_by_nnedi_okorafor"></a>Remote Control. By Nnedi Okorafor.  2021 </summary>
 
 ### Remote Control (4:07)  
@@ -6877,7 +6895,7 @@ Reading Notes: Set largely in a rural area outside Philadelphia sometime between
 Here is an example of the kind of writing that I found more soul-sucking than soul renewing:  
 >"Courage is no definite or stedfast principle. Let that man who shall purpose to assign motives to the actions of another, blush at his folly and forbear. Not more presumptuous would it be to attempt the classification of all nature, and the scanning of supreme intelligence. I gazed for a minute at the window, and fixed my eyes, for a second minute, on the ground. I drew forth from my pocket, and opened, a penknife. This, said I, be my safe-guard and avenger. The assailant shall perish, or myself shall fall. I had locked up the house in the morning, but had the key of the kitchen door in my pocket. I, therefore, determined to gain access behind. Thither I hastened, unlocked and entered. All was lonely, darksome, and waste. Familiar as I was with every part of my dwelling, I easily found my way to a closet, drew forth a taper, a flint, tinder, and steel, and, in a moment as it were, gave myself the guidance and protection of light."  
 
-Isn't the final sentence about the complexity of *turning on light* at night interesting?  
+Isn't the final sentence, though, about the complexity of *turning on light* at night interesting?  
 
 Wikipedia Summary: [wikipedia.org/wiki/Wieland_(novel)](https://en.wikipedia.org/wiki/Wieland_(novel))  
 
@@ -7040,6 +7058,20 @@ The most interesting in AI.
 
 
 
+<details>
+<summary><a name=""></a>Zodiac. By Neal Stephenson  </summary>
+
+### Zodiac. (10:00)  
+Audio: https://www.overdrive.com/media/279448/zodiac  
+eBook: https://www.overdrive.com/media/1276611/zodiac  
+By [Neal Stephenson](https://en.wikipedia.org/wiki/Neal_Stephenson) (1959 - _)  
+
+Reading Notes:   
+
+
+</details>
+
+
 
 <details>
 <summary><a name="darwin_elevator_by_jason_m_hough"></a>The Darwin Elevator -- The Dire Earth Cycle, #1 in series. By Jason M. Hough. 2013 </summary>
@@ -7118,23 +7150,6 @@ For an excellent biography of Martha Ballard I recommend, "[A Midwife's Tale -- 
 
 
 
-
-
-<details><summary><a name="deaths_end_by_cixin_liu"></a>Remembrance of Earth's Past trilogy, Book #3: Death's End. By Cixin Liu. 2010/2016 </summary>
-
-### Death's End -- Remembrance of Earth's Past Book #3.  (13:26)  
-Audio: https://www.overdrive.com/media/2938117/deaths-end  
-eBook: https://www.overdrive.com/media/2192624/deaths-end  
-By [Cixin Liu (Liú Cíxīn)](https://en.wikipedia.org/wiki/Liu_Cixin)  (1963 – )  
-
-Reading Notes: If you have not already done so, you might try to read [book #1](#the_three_body_problem_by_cixin_liu) and [book #2](#the_dark_forest_by_cixin_liu) in this [hard science fiction](https://en.wikipedia.org/wiki/Hard_science_fiction) trilogy first.  
-Then it gets both interesting and confusing (*see the [Wikipedia summary](https://en.wikipedia.org/wiki/Death%27s_End) if you want to know more*...)  
-
-Wikipedia Summary: https://en.wikipedia.org/wiki/Death%27s_End  
-
-This is book #3 of the [`Remembrance of Earth's Past` trilogy](https://en.wikipedia.org/wiki/Remembrance_of_Earth%27s_Past).  
-
-</details>
 
 
 
