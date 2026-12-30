@@ -7059,7 +7059,7 @@ The most interesting in AI.
 
 
 <details>
-<summary><a name=""></a>Zodiac. By Neal Stephenson  </summary>
+<summary><a name="zodiac_by_neal_stephenson"></a>Zodiac. By Neal Stephenson  </summary>
 
 ### Zodiac. (10:00)  
 Audio: https://www.overdrive.com/media/279448/zodiac  
@@ -7067,6 +7067,10 @@ eBook: https://www.overdrive.com/media/1276611/zodiac
 By [Neal Stephenson](https://en.wikipedia.org/wiki/Neal_Stephenson) (1959 - _)  
 
 Reading Notes:   
+
+
+Overdrive Summary:  [overdrive.com/.../zodiac](https://www.overdrive.com/media/1276611/zodiac)  
+>Neal Stephenson's eco-thriller Zodiac features Sangamon Taylor, a New Age Sam Spade who sports a wet suit instead of a trench coat and prefers Jolt from the can to Scotch on the rocks. He knows about chemical sludge the way he knows about evil - all too intimately. And the toxic trail he follows leads to some high and foul places.  Before long, Taylor's house is bombed, his every move followed, he's adopted by reservation Indians, moves onto the FBI's most wanted list, makes up with his girlfriend, and plays a starring role in the near-assassination of a presidential candidate. Closing the case with the aid of his burnout roomate, his tofu-eating comrades, three major networks, and a range of unconventional weaponry, Sangamon Taylor pulls off the most startling caper in Boston Harbor since the Tea Party.  As he navigates this ecological thriller with hardboiled wit and the biggest outboard motor he can get his hands on, Taylor reveals himself as one of the last of the white-hatted good guys in a very toxic world.  
 
 
 </details>
