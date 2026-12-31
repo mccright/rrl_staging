@@ -111,6 +111,8 @@ Some Quotes from the book:
 
 </details>
 
+A collection of quotes from the book is available on [wikiquote](https://en.wikiquote.org/wiki/Anathem).  
+
 </details>
 
 
@@ -182,6 +184,8 @@ Summary:
 ..."nanotechnology made nearly anything possible, and so the cultural role in deciding what *should* be done with it had become far more important than imagining what *could* be done with it." (page 37)  This book [covers a lot of territory](https://en.wikipedia.org/wiki/The_Diamond_Age).  Written in the early 1990s, Stephenson created a world in the 3rd or 4th decade of the 21st century where nanotechnology had changed *everything* and humanity was characterized by extreme tribalism.  
 
 Wikipedia Summary: https://en.wikipedia.org/wiki/The_Diamond_Age  
+
+There are quotes from this book available on [wikiquotes](https://en.wikiquote.org/wiki/The_Diamond_Age).  
 
 </details>
 
