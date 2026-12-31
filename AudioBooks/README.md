@@ -3801,7 +3801,7 @@ Audio: https://www.overdrive.com/media/137124/legacy-of-ashes
 eBook: https://www.overdrive.com/media/148005/legacy-of-ashes  
 By [Tim Weiner](https://en.wikipedia.org/wiki/Tim_Weiner)  (1956 – )  
 
-Reading Notes: The author describes a roughly 60 year run of CIA failure (*with a few, sporatic successes*).  It seems like required reading for everyone in the U.S.  Our leaders regularly tell us that some peoples are evil and worthy of the violence that U.S. forces (public and secret) can inflict upon them.  This book might help build some context for making better informed decisions about voting for those leaders who offer no more than *intelligence* as their justification for war (*or more somply **violence** without the structure of war*).  Read the [Wikipedia summary](https://en.wikipedia.org/wiki/Legacy_of_Ashes_(book)) to get some sense of the range of criticisms aimed at this book as well.  
+Reading Notes: The author describes a roughly 60 year run of CIA failure (*with a few, sporatic successes*).  It seems like required reading for everyone in the U.S.  Our leaders regularly tell us that some peoples are evil and worthy of the violence that U.S. forces (public and secret) can inflict upon them.  This book might help build some context for making better informed decisions about voting for those leaders who offer no more than *intelligence* as their justification for war (*or more simply **violence** without the structure of war*).  Read the [Wikipedia summary](https://en.wikipedia.org/wiki/Legacy_of_Ashes_(book)) to get some sense of the range of criticisms aimed at this book as well.  
 
 Wikipedia Summary: https://en.wikipedia.org/wiki/Legacy_of_Ashes_(book)  
 
@@ -4083,7 +4083,7 @@ Audio: https://www.overdrive.com/media/4866858/the-lost-book-of-adana-moreau
 eBook: https://www.overdrive.com/media/4729940/the-lost-book-of-adana-moreau  
 By [Michael Zapata](https://www.michaelzapata.com/about.html), on the [Shipman Agency site](https://www.theshipmanagency.com/michael-zapata) and on [LinkedIn](https://www.linkedin.com/in/michael-zapata-0754914)  ( – )  
 
-Reading Notes:  This book is another huge winner --> you should read it.  I started this book yesterday morning and am writing this text after having finished around noon today -- it is the kind of book that quickly drew me in and kept me engaged with the characters -- and engaged with the writing itself. As this story crosses centuries and cultures I thought initially it did so via elements of what I believe is often called *[magical realism](https://en.wikipedia.org/wiki/Magic_realism)*. Zapata builds each sub-plot around a dense structure of realistic detail while injecting what at first seemed like *magical or fantastical elements.*  But the more that I thought about the details, I now believe that he just has *magical* skills -- hugging complex and diverse realities as a master story-teller and a master literary craftsman. As a reader the book seems to *argue* that the reality that our decisions result in impacts far, far beyond their immediate context.  The story incorporates themes of family, diaspora, immigration, exile, and the way we characterize cultures/societies not our own and how we treat each other first-hand, as well as ideas that support the existance of multiple *parallel* worlds that are described by quantum physics (*if you find this last idea an interesting concept and want to read more fiction incorporating it, see Neal Stephenson's "[Anathem](https://mccright.github.io/rrl/Books/#anathem_neal_stephenson)" and if you are intrigued by the idea(s) and want to learn more, see Neal Stephenson's [acknowledgments](https://www.nealstephenson.com/acknowledgments.html) page starting at "Philosophical and Scientific Ideas."*).  Jason Heller's review of this book, "[Multiple Universes Fill The Pages Of 'The Lost Book Of Adana Moreau'](https://www.npr.org/2020/02/05/802654221/multiple-universes-fill-the-pages-of-the-lost-book-of-adana-moreau)" is better than anything that I could write about this book -- see it if you want to know more.  This is my second book after listening to "[Caste](#caste_isabel_wilkerson)" by [Isabel Wilkerson](https://en.wikipedia.org/wiki/Isabel_Wilkerson) and I think her research and writing is an excellent preparation for reading Zapata's novel, which explores some of the same social territory across generations.  
+Reading Notes:  This book is another huge winner --> you should read it.  I started this book yesterday morning and am writing this text after having finished around noon today -- it is the kind of book that quickly drew me in and kept me engaged with the characters -- and engaged with the writing itself. As this story crosses centuries and cultures I thought initially it did so via elements of what I believe is often called *[magical realism](https://en.wikipedia.org/wiki/Magic_realism)*. Zapata builds each sub-plot around a dense structure of realistic detail while injecting what at first seemed like *magical or fantastical elements.*  But the more that I thought about the details, I now believe that he just has *magical* skills -- hugging complex and diverse realities as a master story-teller and a master literary craftsman. As a reader the book seems to *argue* that the reality that our decisions result in impacts far, far beyond their immediate context.  The story incorporates themes of family, diaspora, immigration, exile, and the way we characterize cultures/societies not our own and how we treat each other first-hand, as well as ideas that support the existance of multiple *parallel* worlds that are described by quantum physics (*if you find this last idea an interesting concept and want to read more fiction incorporating it, see Neal Stephenson's "[Anathem](https://mccright.github.io/rrl/#anathem_neal_stephenson)" and if you are intrigued by the idea(s) and want to learn more, see Neal Stephenson's [acknowledgments](https://www.nealstephenson.com/acknowledgments.html) page starting at "Philosophical and Scientific Ideas."*).  Jason Heller's review of this book, "[Multiple Universes Fill The Pages Of 'The Lost Book Of Adana Moreau'](https://www.npr.org/2020/02/05/802654221/multiple-universes-fill-the-pages-of-the-lost-book-of-adana-moreau)" is better than anything that I could write about this book -- see it if you want to know more.  This is my second book after listening to "[Caste](#caste_isabel_wilkerson)" by [Isabel Wilkerson](https://en.wikipedia.org/wiki/Isabel_Wilkerson) and I think her research and writing is an excellent preparation for reading Zapata's novel, which explores some of the same social territory across generations.  
 
 [Overdrive Summary](https://www.overdrive.com/media/4866858/the-lost-book-of-adana-moreau):  
 >In 1929 in New Orleans, a Dominican immigrant named Adana Moreau writes a science fiction novel. The novel earns rave reviews, and Adana begins a sequel. Then she falls gravely ill. Just before she dies, she destroys the only copy of the manuscript.
@@ -5671,7 +5671,7 @@ eBook: https://www.overdrive.com/media/2962712/the-rise-and-fall-of-d-o-d-o
 By [Neal Stephenson](https://en.wikipedia.org/wiki/Neal_Stephenson) (1959 - _) and [Nicole Galland](https://en.wikipedia.org/wiki/Nicole_Galland) and [nicolegalland.com](https://www.nicolegalland.com/about-the-author)  
 
 Reading Notes: Stephenson builds a world where "magic," "witches" and quantum physics are brought together to help fight *enemies* of the U.S. That setup might be off-putting for some, but his imagination and skills as a writer make every one of its 768 pages and every minute of the recording's 24 hours worth the investment.  The audio version is performed by a talented cast that add to the joy of experiencing this entertaining novel.  It is a complicated story and I couldn't do it justice here, see the [Wikipedia Summary](https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_D.O.D.O.) for a proper outline/overview.  
-The *sciencey* thread of the story depends on the existance of multiple *parallel* worlds that are described by quantum physics (*if you find this last idea an interesting concept and want to read more fiction incorporating it, see Neal Stephenson's "[Anathem](https://mccright.github.io/rrl/Books/#anathem_neal_stephenson)" and if you are intrigued by the idea(s) and want to learn more, see Neal Stephenson's [acknowledgments](https://www.nealstephenson.com/acknowledgments.html) page starting at "Philosophical and Scientific Ideas."*)  
+The *sciencey* thread of the story depends on the existance of multiple *parallel* worlds that are described by quantum physics (*if you find this last idea an interesting concept and want to read more fiction incorporating it, see Neal Stephenson's "[Anathem](https://mccright.github.io/rrl/#anathem_neal_stephenson)" and if you are intrigued by the idea(s) and want to learn more, see Neal Stephenson's [acknowledgments](https://www.nealstephenson.com/acknowledgments.html) page starting at "Philosophical and Scientific Ideas."*)  
 In 2021, Nicole Galland published a sequel named [Master of the Revels: A Return to Neal Stephenson's D.O.D.O.](https://en.wikipedia.org/wiki/Master_of_the_Revels:_A_Return_to_Neal_Stephenson%27s_D.O.D.O.).  
 
 * Dr. Melisande Stokes, Tristan Lyons, Dr. Frank Oda, Erszebet Karpathy,   
@@ -5681,6 +5681,8 @@ In 2021, Nicole Galland published a sequel named [Master of the Revels: A Return
 * Diachronic Shear, a catastrophic *explosion* that occurs when history is changed too much or too quickly...  
 
 Wikipedia Summary: https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_D.O.D.O.  
+A collection of quotes from the book on [wikiquote](https://en.wikiquote.org/wiki/Neal_Stephenson#The_Rise_and_Fall_of_D.O.D.O._(2017)).  
+
 OverDrive Summary: https://www.overdrive.com/media/2985775/the-rise-and-fall-of-d-o-d-o  
 
 </details>
@@ -7056,18 +7058,39 @@ Brian & James
 The most interesting in AI.
 
 
+<details>
+<summary><a name="the_mission_cia_21st_cent_by_tim_weiner"></a>The Mission -- The CIA in the 21st Century. By Tim Weiner 2025 </summary>
+
+### The Mission -- The CIA in the 21st Century. (17:00) 454 pp.  
+Audio: https://www.overdrive.com/media/11387502/the-mission  
+eBook: https://www.overdrive.com/media/11387536/the-mission  
+By [Tim Weiner](https://en.wikipedia.org/wiki/Tim_Weiner)  (1956 – )  
+
+Reading Notes: Like his [previous book on the history of the CIA](#legacy_of_ashes_by_tim_weiner) this seems like essential reading. It is also an excellent example of writing about difficult and complex topics while also identifying all his *characters* by name -- which, I think, adds gravity to this book.  
+If this nonfiction book is accurate -- what a mess... It seems like U.S. leaders in the 21st century too often don't listen to nor ask good questions of each other. Instead choosing to disrespect and ignore. In that *soup* the CIA, while hiring and cultivating numerous ethical experts-in-their-fields, extended its 20th century habit of also hiring and promoting too many unethical and corrupt individuals *on the ground* and at their various headquarters.  Those evil (*because of the resulting human impacts*) tendencies are core to the book's opening review of how U.S. leaders executed wars in Afghanistan and Iraq.   
+
+For a history of the CIA's first sixty years, i.e., in the 20th century, see Tim Weiner's [Legacy of Ashes. -- The History of the CIA](#legacy_of_ashes_by_tim_weiner).  Reading this earlier book also provides a foundation for more broadly understanding the organization at the start of the 21st century as well as background on some of the key individuals.  
+
+Review By [Scott Anderson](https://en.wikipedia.org/wiki/Scott_Anderson_(writer)): [nytimes.com/.../review/the-mission-tim-weiner](https://www.nytimes.com/2025/07/15/books/review/the-mission-tim-weiner.html)  
+Wikipedia Summary: [wikipedia.org/wiki/The_Mission:_The_CIA_in_the_21st_Century](https://en.wikipedia.org/wiki/The_Mission:_The_CIA_in_the_21st_Century)  
+
+
+</details>
+
+
 
 
 <details>
-<summary><a name="zodiac_by_neal_stephenson"></a>Zodiac. By Neal Stephenson  </summary>
+<summary><a name="zodiac_by_neal_stephenson"></a>Zodiac. By Neal Stephenson. 1988  </summary>
 
 ### Zodiac. (10:00)  
 Audio: https://www.overdrive.com/media/279448/zodiac  
 eBook: https://www.overdrive.com/media/1276611/zodiac  
 By [Neal Stephenson](https://en.wikipedia.org/wiki/Neal_Stephenson) (1959 - _)  
 
-Reading Notes:   
+Reading Notes: This novel follows manic radical environmentalist, chemist, scientist Sangamon Taylor on a long and complex journey as he attempts to hold a chemical company magnate/presidential candidate accountable for massive toxic pollution, with special emphasis on a family of new pollutants (associated with organic chlorine compounds) in Boston harbor. The characters and the story-telling felt very 1980s to me -- 1980s in a way that some might find offensive or off-putting.  Aside from that, it is a fast-paced [action](https://en.wikipedia.org/wiki/Action_fiction) [thriller](https://en.wikipedia.org/wiki/Thriller_(genre)) that was entertaining-enough and I found the audio edition a reasonable companion while doing chores.  
 
+If you want to know more, see the [wikipedia summary](https://en.wikipedia.org/wiki/Zodiac_(novel)) or a collection of quotes on [wikiquote](https://en.wikiquote.org/wiki/Neal_Stephenson#Zodiac_.281988.29).  
 
 Overdrive Summary:  [overdrive.com/.../zodiac](https://www.overdrive.com/media/1276611/zodiac)  
 >Neal Stephenson's eco-thriller Zodiac features Sangamon Taylor, a New Age Sam Spade who sports a wet suit instead of a trench coat and prefers Jolt from the can to Scotch on the rocks. He knows about chemical sludge the way he knows about evil - all too intimately. And the toxic trail he follows leads to some high and foul places.  Before long, Taylor's house is bombed, his every move followed, he's adopted by reservation Indians, moves onto the FBI's most wanted list, makes up with his girlfriend, and plays a starring role in the near-assassination of a presidential candidate. Closing the case with the aid of his burnout roomate, his tofu-eating comrades, three major networks, and a range of unconventional weaponry, Sangamon Taylor pulls off the most startling caper in Boston Harbor since the Tea Party.  As he navigates this ecological thriller with hardboiled wit and the biggest outboard motor he can get his hands on, Taylor reveals himself as one of the last of the white-hatted good guys in a very toxic world.  
@@ -7579,13 +7602,6 @@ Reading Notes:
 
 
 </details>
-
-
-
-
-Check on:  
-THE MISSION: The CIA in the 21st Century | By Tim Weiner | Mariner | 454 pp.  
-Review: https://www.nytimes.com/2025/07/15/books/review/the-mission-tim-weiner.html  
 
 
 
