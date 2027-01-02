@@ -1251,7 +1251,7 @@ Review by By Ben Macintyre: [https://www.nytimes.com/.../book-and-dagger-elyse-g
 </details>
 
 
-<details><summary>The Book of Tea.  By Kakuzō Okakura.  1906 </summary>
+<details><summary><a name="book_of_tea_by_kakuzo_okakura"></a>The Book of Tea.  By Kakuzō Okakura.  1906 </summary>
 
 ### The Book of Tea.  (2:09)  
 https://librivox.org/the-book-of-tea-by-kakuzo-okakura-2/  
@@ -5089,11 +5089,34 @@ By [Octavia E. Butler](https://en.wikipedia.org/wiki/Octavia_E._Butler)  (1947 �
 Reading Notes: This is [distopian](https://en.wikipedia.org/wiki/Dystopian_fiction) [speculative fiction](https://en.wikipedia.org/wiki/Speculative_fiction) set in a [post-apocalyptic](https://en.wikipedia.org/wiki/Apocalyptic_and_post-apocalyptic_fiction) environment characterized by the impacts of [climate change](https://en.wikipedia.org/wiki/Climate_change), [economic inequality](https://en.wikipedia.org/wiki/Economic_inequality) and [social inequality](https://en.wikipedia.org/wiki/Social_inequality). Butler presents the story in the form of a journal kept by the its central character Lauren Oya Olamina, an African American teenager who possesses "[hyper-empathy](https://en.wikipedia.org/wiki/Empathy)" or "sharing" (*the uncontrollable ability to feel the sensations she witnesses in others*).  The book follows Lauren through the violent collapse of her childhood world and her journey north to found a community based on her developing "Earthseed religion," later a collection of texts titled "Earthseed: The Books of the Living."  
 In parallel, a radical, corrupt, [authoritarian](https://en.wikipedia.org/wiki/Authoritarian_leadership_style) U.S. [loosens labor protections](https://en.wikipedia.org/wiki/Authoritarian_capitalism), creating a rise in company towns owned by foreign businesses.  These businesses reintroduce slavery into their operations -- adding an ominous new dimension to the broader social collapse.  
 
-Wikipedia Summary: https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel)  
+Wikipedia Summary: [wikipedia.org/wiki/Parable_of_the_Sower_(novel)]https://en.wikipedia.org/wiki/Parable_of_the_Sower_(novel))  
 
 
 </details>
 
+<details><summary><a name="parable_of_the_talents_by_octavia_butler"></a>Parable of the Talents -- Earthseed Series #2. By Octavia E. Butler. 1998 </summary>
+
+### Parable of the Talents -- Earthseed Series #2  (15:00)  
+Audio: https://www.overdrive.com/media/12824903/parable-of-the-talents  
+eBook: https://www.overdrive.com/media/9722439/parable-of-the-talents  
+By [Octavia E. Butler](https://en.wikipedia.org/wiki/Octavia_E._Butler)  (1947 – 2006)  
+
+Reading Notes: This the second and final volume of the Earthseed Series (*see [volume one](#parable_of_the_sower_by_octavia_butler) before reading this*). It is [distopian](https://en.wikipedia.org/wiki/Dystopian_fiction) [speculative fiction](https://en.wikipedia.org/wiki/Speculative_fiction) set in a [post-apocalyptic](https://en.wikipedia.org/wiki/Apocalyptic_and_post-apocalyptic_fiction) environment characterized by the impacts of [climate change](https://en.wikipedia.org/wiki/Climate_change), [economic inequality](https://en.wikipedia.org/wiki/Economic_inequality) and [social inequality](https://en.wikipedia.org/wiki/Social_inequality).  
+This story is told from the points of view of Earthssed prophet Lauren Oya Olamina, her daughter Larkin Olamina (AKA Asha Vere), and Lauren's husband Taylor Franklin Bankole. The novel is constructed of journal entries by Lauren and Bankole and passages by Asha Vere. It begins five years after the events of the volume one [Parable of the Sower](#parable_of_the_sower_by_octavia_butler).  
+
+In this volume, a [Christian fundamentalist](https://en.wikipedia.org/wiki/Christian_fundamentalism) denomination called "Christian America" led by President Andrew Steele Jarret is attempting to remake the United States under the slogan "[Make America Great Again](https://en.wikipedia.org/wiki/Make_America_Great_Again)" (*remember, this book was originally published in 1998*).  Their highest priority seems to be a crusade to *cleanse* America of non-Christian faiths (at ground level, this included employing extreme violence, rape and witch burnings). Those in power use "shock collars" to enforce slavery upon slaves.  Larkin is adopted by an African American family and renamed "Asha Vere Alexander."  After the Jarret administration and their followers are ousted in response to the "Alaska-Canada war," Lauren publishes "Earthseed: The First Book of the Living" online and searches for her daughter.  Earthseed and Lauren's influence spread nationwide. Her daughter -- now Asha -- grew up largely unloved, became an academic historian, learned that Lauren is her biological mother, they communicate, but never really bond. At the age of 81, Loren sees Earthseed starship *Christopher Columbus*, lift off with settlers destine for the first human colony on another world.  
+
+I believe that Octavia E. Butler was an enormous, yet fantastically under-appreciated genius.  We were all poorer and at greater risk because of her early death and too-often neglected wisdom.  
+For example -- in addition to the Earthseed Series and her [published works](https://en.wikipedia.org/wiki/Octavia_E._Butler#Works) -- see:  
+* "“[A Few Rules for Predicting the Future” by Octavia E. Butler](https://godischange.org/2024/06/09/a-few-rules-for-predicting-the-future-by-octavia-e-butler/)." by John Halstead.  
+and her  
+* "[The Books of the Living](https://godischange.org/the-book-of-the-living/) (which I view as the Earthseed *bible*)  
+
+
+Wikipedia Summary: [wikipedia.org/wiki/Parable_of_the_Talents_(novel)](https://en.wikipedia.org/wiki/Parable_of_the_Talents_(novel))  
+
+
+</details>
 
 <details>
 <summary><a name="the_paris_express_by_emma_donoghue"></a>The Paris Express. By Emma Donoghue. 2025 </summary>
